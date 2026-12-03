@@ -788,6 +788,6 @@ function cloze(m){app.innerHTML=`<div class="sub">Tap a blank after saying the a
 function crit(m){app.innerHTML=`<div class="card warn"><b>Scholarly critiques.</b> Added from the standard literature, not from your notes. Cite scholars and works only where you are sure, and cross-check with your texts.</div>`+m.CRIT.map(([h,l])=>`<div class="card"><h3>${h}</h3><ul>${l.map(([s,t])=>`<li><b>${s}:</b> ${t}</li>`).join("")}</ul></div>`).join("")}
 function mem(m){app.innerHTML=m.MN.map(([a,t])=>`<div class="card"><div class="mn">${a}</div>${t}</div>`).join("")}
 function fix(m){app.innerHTML=`<div class="sub">Points to double-check before using in the exam.</div>`+m.FIX.map(([a,b])=>`<div class="card fix"><b>${a}</b><div>${b}</div></div>`).join("")}
-function write(m){app.innerHTML=m.WRITE}
+
 home();
 </script></body></html>
