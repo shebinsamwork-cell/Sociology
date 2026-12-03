@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sociology Optional · Study Lab</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#23201b;--mut:#6b645a;--acc:#9a3412;--acc2:#1d4e5f;--ok:#2f7d4f;--bad:#b42318;--line:#e2d9c6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1814;--card:#24211c;--ink:#f1ebdd;--mut:#a39a89;--acc:#f0a070;--acc2:#7ec3d6;--ok:#6fcf97;--bad:#ff8a7a;--line:#3a352c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a1814;--card:#24211c;--ink:#f1ebdd;--mut:#a39a89;--acc:#f0a070;--acc2:#7ec3d6;--ok:#6fcf97;--bad:#ff8a7a;--line:#3a352c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+header{padding:18px 16px 6px;max-width:720px;margin:auto}
+h1{font-size:22px;margin:0;letter-spacing:-.3px}h1 span{color:var(--acc)}
+.sub{color:var(--mut);font-size:13px;font-family:system-ui,sans-serif}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:720px;margin:auto;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+nav button{font:600 13px system-ui,sans-serif;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;white-space:nowrap;cursor:pointer}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{max-width:720px;margin:auto;padding:6px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card h3{margin:0 0 6px;font-size:17px;color:var(--acc2)}
+.tag{font:700 11px system-ui,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--acc)}
+ul{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:700}
+.btn{font:600 14px system-ui,sans-serif;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;margin:4px 6px 4px 0}
+.btn.p{background:var(--acc2);color:#fff;border-color:var(--acc2)}
+.fc{min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px;cursor:pointer;padding:22px}
+.opt{display:block;width:100%;text-align:left;margin:7px 0;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:15px/1.4 Georgia,serif;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.why{font-size:14px;color:var(--mut);margin-top:8px}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--ok)}
+.mn{font-size:20px;font-weight:700;color:var(--acc)}
+.fix{border-left:4px solid var(--bad)}
+input[type=text],textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:15px Georgia,serif}
+.blank{display:inline-block;min-width:70px;border-bottom:2px dashed var(--acc);cursor:pointer;color:transparent;user-select:none}.blank.show{color:var(--ok);font-weight:700}
+textarea{min-height:150px;resize:vertical;line-height:1.5}select{padding:9px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.muted{color:var(--mut);font-size:13px}.pill{display:inline-block;padding:3px 8px;border:1px solid var(--line);border-radius:99px;font:12px system-ui,sans-serif;margin:2px}.qbox{border-left:4px solid var(--acc2)}.goodbox{border-left:4px solid var(--ok)}.warnbox{border-left:4px solid var(--bad)}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--acc2);outline-offset:1px}
+</style></head><body>
+<header><h1>Sociology <span>Study Lab</span></h1><div class="sub">Lecture-based core + syllabus mapping + PYQs + answer practice</div></header>
+<nav id="nav"></nav><main id="app">
+<!-- Static fallback: visible in file previews that do not execute JavaScript. The interactive study lab loads in a browser with JavaScript enabled. -->
+<section class="card"><div class="tag">Study Lab v2 · Static preview</div><h2>Your six completed thinker modules</h2><p>This is the preview content. For interactive tabs, flashcards, quizzes, PYQ tracking, answer-writing and spaced revision, open this file in Safari or another browser with JavaScript enabled.</p></section>
+<section class="card"><h3>1. Émile Durkheim</h3><p>Social facts and sociological method · Suicide and its types · Division of labour and solidarity · Religion, sacred/profane and collective effervescence · Law and solidarity.</p><p><b>Added:</b> syllabus mapping, topic-wise PYQs, contemporary applications, practice prompts, answer-writing rubric and spaced revision.</p></section>
+<section class="card"><h3>2. Karl Marx</h3><p>Historical materialism · Mode of production · Forces and relations of production · Class and class struggle · Alienation · Surplus value · Commodity fetishism · Primitive accumulation.</p><p><b>Added:</b> syllabus mapping, PYQs, digital/platform capitalism applications, practice prompts and answer-writing rubric.</p></section>
+<section class="card"><h3>3. Max Weber</h3><p>Social action and Verstehen · Ideal types · Methodology and objectivity · Authority and legitimacy · Bureaucracy · Rationalisation · Protestant ethic · Class, status and party.</p><p><b>Added:</b> formal/substantive rationality, Protestant ethic, stratification, PYQs and applications.</p></section>
+<section class="card"><h3>4. Talcott Parsons</h3><p>Voluntaristic theory of action · Unit act · Social system · Functional prerequisites · AGIL · Pattern variables · Equilibrium and social change.</p><p><b>Added:</b> independent Parsons module, syllabus map, PYQs, applications and practice prompts.</p></section>
+<section class="card"><h3>5. Robert K. Merton</h3><p>Middle-range theory · Manifest and latent functions · Dysfunction and functional alternatives · Anomie and deviance · Reference groups · Relative deprivation · Self-fulfilling prophecy · Role-set and status-set.</p><p><b>Added:</b> separate module, expanded concepts, syllabus map, PYQs and practice prompts.</p></section>
+<section class="card"><h3>6. G. H. Mead</h3><p>Mind, self and society · Significant symbols and language · I and Me · Play and game stages · Role-taking · Generalised other · Symbolic interactionism.</p><p><b>Added:</b> syllabus map, PYQs, contemporary identity applications and answer-writing prompts.</p></section>
+<section class="card"><h3>What the interactive version contains</h3><p>For each thinker: Learn · Syllabus · Actual PYQs · Critiques · Applications · Flashcards · Quiz · Cumulative test · Fill blanks · Memory · Fix notes · Answer lab · Review due.</p><p>Progress and saved answers are stored locally in the browser on this device.</p></section>
+</main>
+<script>
+const MODS={};
+MODS.durkheim=(function(){
+const LEARN=[
+{t:"Religion (Elementary Forms of Religious Life, 1912)",p:[
+"Definition: a unified system of beliefs and practices relative to sacred things, i.e. things set apart and forbidden, which unite adherents into a single moral community called a Church.",
+"Sacred vs profane: the sacred is infinitely superior in power and dignity. Utility does not make a thing sacred; rituals can move a thing from profane to sacred.",
+"“God” is absent from the definition because godless religions exist (Buddhism), yet the sacred is essential to every religion.",
+"Method: studied the Arunta (Australian aboriginal) totemic clan through secondary accounts. Totem (churinga) worship = society worshipping itself.",
+"Six functions: shared morality · social control · mirrors man–society relation (society is to man what God is to the worshipper) · strength in hard times (e.g. death) · collective effervescence · social solidarity.",
+"Modernity: religion is not dying but transforms into civic religion (flag, anthem, nation). Heterogeneous societies need this cohesion."],
+c:["Ignores violence and evils linked to religion (e.g. Sati)","“Armchair sociologist”: no direct fieldwork","Over-dichotomous: sacred and profane overlap (books, meals)","Extrapolates from a simple tribe to complex world religions","Ignores patriarchy: religion legitimises oppression of women","Equates secularisation with religion being replaced by nationalism"]},
+{t:"Division of Labour in Society (1893)",p:[
+"Core puzzle: with rising individualism, what keeps modern society from falling apart?",
+"Scope: broader than Adam Smith’s economic efficiency. Its function is moral and social: it creates solidarity.",
+"Transition drivers: Volume (population size) + Material density (people per area) + Moral density (frequency of interaction) = Dynamic density. All low in pre-modern, high in modern societies.",
+"Pre-modern: tasks by ascription (caste, family, gender, age), few occupations, simple technology. Modern: tasks by achievement (skill, education, interest), tens of thousands of occupations, high specialisation.",
+"Specialisation regulates competition: a C++ programmer competes only with other C++ programmers.",
+"Mechanical solidarity (pre-modern) = sameness, homogeneity, strong collective conscience. Organic solidarity (modern) = interdependence, complementarity.",
+"Transition produces Anomie: normlessness, with absent or conflicting norms, unlimited desires, confusion. Durkheim says it is temporary."],
+c:["Overly optimistic: anomie may not simply pass","Underplays conflict and exploitation (Marxist critique)","Overstates the move from mechanical to organic; both coexist","Ignores patriarchy and caste in division of labour"]},
+{t:"Abnormal forms and solutions",p:[
+"1. Anomic division of labour: no norms regulating work, so labour–capital conflict.",
+"2. Forced division of labour: roles imposed by poverty, caste or parents, not aptitude.",
+"3. Inadequate organisation: unclear job roles and coordination, so efficiency falls (fix: KRAs/KPIs).",
+"Solutions: (i) Professional associations (MCI, Bar Council, Press Council of India), (ii) Contracts, (iii) The State (reservations, scholarships, anti-discrimination)."],c:[]},
+{t:"Social Facts and Suicide (Le Suicide, 1897)",p:[
+"Social facts: collective ways of acting, feeling and thinking that are external to, independent of, coercive over, and general across individuals.",
+"Material social facts (tangible: technology, architecture) vs non-material (morality, collective conscience, public opinion).",
+"Rules: treat social facts as things · classify normal vs pathological · explain a social fact only by other social facts.",
+"Suicide rate is a social fact, explained by two variables: social integration and moral regulation."],c:[]},
+{t:"Four types of suicide (Lecture 15)",p:[
+"Suicide = any action or inaction by a person who knows the result will be death.",
+"Egoistic: very low social integration (urban life, high in modern society, e.g. Kota students living away from family).",
+"Altruistic: excessive integration (jauhar, sati, soldiers’ martyrdom, Jain sallekhana).",
+"Anomic: very low moral regulation (economic booms and busts, stock exchange, unmet rising aspirations such as farmer debt).",
+"Fatalistic: excessive regulation (prison, over-controlling academic or family pressure)."],
+c:["Official data is unreliable and underreported","Excludes attempted suicides (more women attempt, more men complete)","Ignores cultural and religious differences in recording (Catholic cover-up vs celebrated sallekhana)","Ecological fallacy: regional data used to infer individual propensity","Downplays psychological factors"]}];
+
+const CARDS=[
+["Durkheim’s definition of religion?","A unified system of beliefs and practices relative to sacred things, which unites adherents into a single moral community called a Church."],
+["Why is “God” absent from his definition?","Godless religions exist (e.g. Buddhism). The sacred, not a deity, is essential."],
+["Which tribe did Durkheim study and how?","The Arunta, via secondary accounts only (hence “armchair sociologist”)."],
+["Totem worship means…","Society worshipping itself."],
+["Six functions of religion","Morality · social control · man–society mirror · strength in hardship · collective effervescence · solidarity."],
+["Civic religion","Modern replacement of sacred symbols (flag, anthem) that binds heterogeneous societies."],
+["Name the 3 factors behind social transformation","Volume, material density, moral density; together = dynamic density."],
+["Moral density","Frequency of social interaction."],
+["Basis of tasks: pre-modern vs modern","Ascription (caste, gender, age) vs achievement (skill, education, interest)."],
+["Mechanical solidarity","Solidarity from sameness and homogeneity (pre-modern)."],
+["Organic solidarity","Solidarity from interdependence and complementarity (modern)."],
+["Anomie","Normlessness: absent or conflicting norms during rapid change; temporary in transition."],
+["Three abnormal forms of division of labour","Anomic, Forced, Inadequate organisation."],
+["Durkheim’s 3 solutions","Professional associations, contracts, the State."],
+["Durkheim’s four types of suicide","Egoistic (low integration), altruistic (high integration), anomic (low regulation), fatalistic (high regulation)."],
+["Ecological fallacy in Durkheim’s Suicide","Using region-level religion data to infer the individual propensity to suicide."],
+["Four features of a social fact","Externality, independence, constraint (coercion), generality."],
+["Two variables behind suicide rates","Social integration and moral regulation."],
+["Durkheim’s three rules of method","Observe facts as things · classify normal/pathological · explain by other social facts."]];
+
+const QUIZ=[
+["Which is NOT part of dynamic density?",["Volume","Material density","Moral density","Occupational prestige"],3,"Dynamic density = volume + material density + moral density."],
+["Why did Durkheim leave “God” out of his definition of religion?",["He was an atheist polemicist","Godless religions like Buddhism exist","God is profane","Totems replace deities"],1,"Buddhism has no creator deity, but still has the sacred."],
+["Mechanical solidarity is based on:",["Interdependence","Contracts","Sameness","State coercion"],2,"Organic solidarity is based on interdependence."],
+["A brilliant student forced by poverty to pull a rickshaw illustrates:",["Anomic division","Forced division","Inadequate organisation","Organic solidarity"],1,"Roles imposed by external circumstances = forced division of labour."],
+["Which criticism targets his method?",["Ignores Sati","Armchair sociology","Ignores patriarchy","Over-celebrates nationalism"],1,"He relied on secondary accounts of the Arunta."],
+["Unclear job roles in an organisation, solved by KRAs and KPIs, is:",["Anomic","Forced","Inadequate organisation","Mechanical"],2,"Poor distribution and coordination of work."],
+["Which is NOT a characteristic of a social fact?",["Externality","Constraint","Generality","Individual consent"],3,"The four are externality, independence, constraint and generality."],
+["Anomie in Durkheim’s division-of-labour thesis is:",["Permanent","A transitional phase","The goal of society","Present only in tribes"],1,"He viewed it as temporary until new norms emerge."],
+["Professional associations (MCI, Bar Council) are Durkheim’s solution to:",["Mechanical solidarity","Abnormal forms of division of labour","Totemism","Sacred–profane overlap"],1,"Self-regulating bodies temper greed and inculcate ethics."]];
+
+const FIX=[
+["Spelling: the notes write “Chirunga”.","The standard term is churinga (Arunta sacred object). Use it in exams."],
+["“Urisa” in the transcript.","The lecturer means Odisha: an example of a low-density rural area. The note keeps the transcript’s spelling."],
+["Sacred and profane as a strict dichotomy.","The notes themselves criticise this: objects can be partly both. State Durkheim’s view, then critique."],
+["Anomie as only transitional.","In Le Suicide, anomie also arises from sudden economic booms and busts. Mention both uses for a fuller answer."],
+["Answer-writing rule from the notes","“Evaluate” needs criticisms; “Elaborate” should be 80–90% theory with a brief critique."]];
+
+const MN=[
+["V-M-M","Volume · Material density · Moral density → Dynamic density"],
+["A-F-I","Anomic · Forced · Inadequate organisation (3 abnormal forms)"],
+["P-C-S","Professional associations · Contract · State (3 solutions)"],
+["E-I-C-G","Externality · Independence · Constraint · Generality (social facts)"],
+["M-C-S-S-E-S","Morality · Control · Society-mirror · Strength · Effervescence · Solidarity"]];
+
+const CLOZE=[
+["Mechanical solidarity comes from [[sameness]]; organic solidarity from [[interdependence]]."],
+["[[Anomie]] means normlessness and is a [[transitional]] phase."],
+["Totem worship is [[society]] worshipping itself."],
+["Durkheim studied the [[Arunta]] tribe through [[secondary]] accounts."]];
+
+const WRITE=`<div class="card"><h3>10-mark frame: “Evaluate Durkheim’s theory of religion”</h3><ul><li><b>Intro:</b> Elementary Forms (1912), definition, sacred/profane</li><li><b>Body:</b> Arunta totemism → society worships itself → six functions → civic religion</li><li><b>Critique:</b> armchair method, ignores conflict and patriarchy, dichotomy, extrapolation</li><li><b>Conclusion:</b> still useful for understanding cohesion (e.g. nationalism, mass rituals)</li></ul></div><div class="card"><div class="tag">Tip</div>Peppering: link anomie to India’s transition (conflicting digital, gender and family norms) for current-affairs flavour.</div>`;
+FIX.push(
+["Dynamic density is not a literal arithmetic equation","Treat volume, material density and moral density as interrelated dimensions that intensify interaction and competition; do not present a numerical formula."],
+["Division of labour and law","Add Durkheim’s distinction between repressive law (mechanical solidarity) and restitutive law (organic solidarity). Law is an indicator of the type of solidarity, not a perfect one-to-one measure."],
+["Integration–regulation matrix","Egoistic/altruistic suicides concern deficient/excessive integration; anomic/fatalistic suicides concern deficient/excessive regulation. Keep the two axes distinct."],
+["Anomie across Durkheim’s works","In Division of Labour, anomic division arises from inadequate regulation of occupational relations; in Suicide, anomic suicide is linked to insufficient regulation of aspirations, including sudden economic disruption."],
+["Altruistic-suicide examples","Do not label sati, jauhar or sallekhana automatically. Explain the specific social context and demonstrate excessive integration before applying the category."],
+["Collective conscience and organic solidarity","Avoid saying collective conscience disappears in modern society. Its form and intensity change; organic solidarity also requires shared moral regulation."]);
+return{title:"Émile Durkheim",lec:"Lectures 10–14",LEARN,CARDS,QUIZ,CLOZE,FIX,MN,WRITE}})();
+MODS.marx=(function(){
+const LEARN=[
+{t:"Hegel, dialectics and materialism",p:[
+"Hegel (idealism): ideas are primary and material reality is their manifestation. Marx (materialism) reverses this: material reality is primary, ideas and consciousness are secondary.",
+"“It is not the consciousness of man that determines his being, but his social being that determines his consciousness.”",
+"Survival comes first: producing the means to satisfy needs is the first historical act, so thought follows material conditions.",
+"Dialectics = progress through the interaction of opposing ideas (thesis ↔ antithesis → synthesis). Three laws: unity and conflict of opposites · quantity turns into quality · negation of negation.",
+"Dialectical materialism applies Hegel’s method to the economy; historical materialism uses it to explain how societies change across epochs."],c:[]},
+{t:"Five epochs of history",p:[
+"Primitive communism: hunting–gathering, no surplus, communal ownership, classless.",
+"Ancient slave society: agriculture and domesticated animals create surplus, private property and a leisure class. Masters vs slaves.",
+"Feudal society: inanimate energy (wind, water) raises surplus. Feudal lords (land owners) vs the have-nots.",
+"Capitalist society: Industrial Revolution and machine production. Bourgeoisie (factory owners) vs proletariat (own only their labour power).",
+"Communist society: classless and exploitation-free, but a higher stage (linear progress), not a return to primitive communism.",
+"Class relations are antagonistic cooperation: interests are incompatible (profit vs wages), yet each class depends on the other. The have-nots are always the numerical majority."],c:[]},
+{t:"Mode of production, base and superstructure",p:[
+"Mode of production = forces of production (land, labour, capital, raw materials, technology) + relations of production (who owns and who works).",
+"Base (infrastructure) = the economy. Superstructure = family, politics, religion, law, education, media and ideology, built on the base.",
+"Religion in particular masks exploitation by redirecting attention to spiritual rather than material wealth."],
+c:["Economic determinism or reductionism: Weber showed Protestant beliefs shaped capitalism (ideas also cause change)"]},
+{t:"Extra Marxist concepts (Lecture 22)",p:[
+"Asiatic mode of production (pre-colonial India and China): no private land ownership, self-sufficient village communities, a centralised monarch extracting tribute through military power and control of irrigation (hydraulic civilisations). Dynasties changed but villages stagnated; Marx saw British rule as brutal but progressive in breaking this stagnation.",
+"Praxis = theory put into practice. Humans alone act consciously and productively; contradictions are resolved by action, not thought alone.",
+"Commodity fetishism: under capitalism value seems to lie in the object itself (an iPhone vs a Samsung), hiding the human labour that creates value, so relations between people become relations between things. Use value = usefulness; exchange value = market value.",
+"Reification (Georg Lukács): thingification. Even emotions are expressed through bought goods and people are treated as objects."],c:["Asiatic mode: critics say it resembled feudalism; Stalin banned it and Marx and Engels later abandoned it"]},
+{t:"Capitalism, surplus value and alienation",p:[
+"Das Kapital: critique of the capitalist mode of production. Circuit M–C–M′ (money → commodity → more money).",
+"Profit = surplus value of labour appropriated by the capitalist. Notes’ example: wages 200 + other inputs 300 = cost 500; sale price 1,100; surplus value/profit 600.",
+"Alienation (alienus = stranger) has four forms: from the product, from the process of production, from oneself (one’s creative essence), from fellow workers and society.",
+"Bourgeoisie are alienated too: competition compels them to produce what the market dictates."],
+c:["Ignores that individuals also work for non-economic incentives (critique of his view of human nature)","Constitutional rights dismissed too lightly","Still relevant: unequal classes and alienation persist (e.g. IT workers at screens 10–6)"]},
+{t:"Class struggle, polarisation and communism",p:[
+"Class polarisation: the petit bourgeoisie sinks into the proletariat, and the proletariat suffers pauperisation (the notes list further processes).",
+"False class consciousness: workers unaware of their exploitation. Class in itself (objective position, divided) → class for itself (aware and united).",
+"Revolution leads to the Dictatorship of the Proletariat (socialism) with two tasks: (1) uproot superstructure vestiges of capitalism, (2) raise productivity.",
+"Communism: no private property, no money, no religion, no alienation."],
+c:["Middle class did not vanish: Dahrendorf’s decomposition of labour in advanced societies","Utopian and unscientific moral language","Eastern bloc dictatorships created a state-backed ruling class as exploitative as the West’s bourgeoisie","Many societies skipped stages (e.g. China jumped feudalism → dictatorship)","Functionalist critique: society also rests on consensus and order, not only conflict"]}];
+const CARDS=[
+["Hegel vs Marx on primacy","Hegel: ideas first. Marx: material reality first."],
+["Marx’s famous dictum on consciousness","Social being determines consciousness, not the reverse."],
+["Three laws of dialectics","Unity and conflict of opposites · quantity → quality · negation of negation."],
+["Five epochs in order","Primitive communism → slave → feudal → capitalist → communist."],
+["Why does surplus appear from the slave stage?","Agriculture and domestication produce more than immediate needs, leading to private property."],
+["Antagonistic cooperation","Classes with incompatible interests that still depend on each other."],
+["Mode of production","Forces of production + relations of production."],
+["Base vs superstructure","Base = economy. Superstructure = family, politics, religion, law, education, media, ideology."],
+["Profit according to Marx","Surplus value of labour appropriated by the capitalist."],
+["Four forms of alienation","Product, process, self, fellow workers/society."],
+["Petit bourgeoisie","Small traders and owners; Marx predicted they would sink into the proletariat."],
+["Class in itself vs for itself","In itself: objective position only. For itself: aware, united, ready for action."],
+["False class consciousness","Workers unaware of their objective exploitation."],
+["Dictatorship of the proletariat: two tasks","Dismantle the old superstructure; raise productivity."],
+["Dahrendorf’s criticism","Decomposition of labour: the middle class did not vanish."],
+["Weber’s counter to Marx","Protestant beliefs helped shape capitalism, so ideas matter too."],
+["Praxis","Theory put into practice; conscious, productive action unique to humans."],
+["Commodity fetishism","Value appears to lie in the object, hiding the human labour behind it."],
+["Reification","Thingification (Lukács): people and emotions treated as objects."],
+["Is communism a return to primitive communism?","No. It is a higher, linear-progress stage."]];
+const QUIZ=[
+["Which is NOT one of Marx’s five epochs?",["Feudal","Ancient slave","Industrial socialism","Primitive communism"],2,"The five are primitive communism, slave, feudal, capitalist and communist."],
+["Marx’s materialism holds that:",["Ideas shape reality","Material conditions shape consciousness","God shapes society","Culture is independent of economy"],1,"Social being determines consciousness."],
+["Profit is, for Marx:",["Reward for risk","Surplus value appropriated by the capitalist","A form of wages","Rent on machinery"],1,"Labour creates more value than its wage."],
+["Alienation from the process of production means:",["Worker lacks control over how production is done","Worker lacks friends","Worker owns nothing","Worker dislikes pay"],0,"The bourgeoisie decides what and how to produce."],
+["‘Class for itself’ means:",["Class unaware of its position","Class aware and ready for collective action","Ruling class","Petit bourgeoisie"],1,"Class consciousness replaces false consciousness."],
+["Which critic argued middle classes persisted through decomposition of labour?",["Weber","Durkheim","Dahrendorf","Parsons"],2,"Ralf Dahrendorf."],
+["The Weberian counter to economic determinism cites:",["Caste","Protestant beliefs","Totemism","Anomie"],1,"Religion shaped capitalism, so base ≠ sole cause."],
+["First task of the dictatorship of the proletariat:",["Create profit","Uproot vestiges of capitalism in the superstructure","Restore religion","Abolish technology"],1,"Then raise productivity."],
+["Which is part of the superstructure?",["Factories","Land","Law","Machinery"],2,"Factories, land and machinery belong to the base."]];
+const CLOZE=[["Marx’s three laws: unity of [[opposites]], quantity to [[quality]], negation of [[negation]]."],["Profit is the [[surplus]] value of labour appropriated by the [[capitalist]]."],["Class [[in]] itself becomes class [[for]] itself through consciousness."],["Dahrendorf said [[decomposition]] of labour kept the middle class alive."]];
+const FIX=[
+["Hegel’s “thesis–antithesis–synthesis”","This triad is a popular simplification often credited to Hegel; he himself rarely used the terms. Safe to write ‘the dialectical method’ in answers."],
+["“Three laws of dialectics”","Usually credited to Engels’ formulation of Marx’s method; mention Marx–Engels together."],
+["“Popularization / properization” in the notes","Transcript errors for pauperisation."],
+["Profit example","Check the arithmetic: cost 500 (incl. 200 wages), sale 1,100, profit 600. Surplus value = value added (800) − wages (200) = 600."],
+["Indian examples (Bihar, Mumbai underworld)","The lecturer says use them for understanding, not in formal answers."]];
+const MN=[["P-S-F-C-C","Please Send Fresh Cash Cheques: Primitive, Slave, Feudal, Capitalist, Communist"],["P-P-S-F","Alienation: Product, Process, Self, Fellow workers"],["U-Q-N","Dialectics: Unity of opposites, Quantity→Quality, Negation of negation"]];
+const WRITE=`<div class="card"><h3>Critically examine Marx’s theory of class struggle</h3><ul><li>Intro: historical materialism and five epochs</li><li>Body: haves vs have-nots, surplus value, alienation, polarisation, class for itself, dictatorship, communism</li><li>Critique: economic determinism (Weber), Dahrendorf, Eastern bloc, utopian</li><li>Conclusion: still relevant for inequality and alienation</li></ul></div>`;
+FIX.push(
+["Historical stages","Present the five epochs as Marx’s broad historical schema, not as a universally accepted, mechanically inevitable sequence followed identically by every society."],
+["Forces and relations of production","Explain contradictions: productive forces may outgrow existing relations of production, generating tensions that can transform a mode of production."],
+["Surplus value and profit","Do not equate the two without qualification. Explain labour-power as a commodity, necessary labour, surplus labour and the transformation of surplus value into forms of profit."],
+["Four dimensions of alienation","Use the 1844 Manuscripts framework: product, process/activity, species-being (human potential), and other human beings. Avoid reducing the fourth dimension to merely ‘fellow workers’."],
+["Primitive accumulation","Add dispossession and separation of producers from means of production as the historical precondition for capitalist wage labour."],
+["Class and ideology","Connect class position with class consciousness, ideology and hegemony; do not imply that objective class position automatically produces revolutionary consciousness."]);
+return{title:"Karl Marx",lec:"Lectures 18–21",LEARN,CARDS,QUIZ,CLOZE,FIX,MN,WRITE}})();
+MODS.weber=(function(){
+const LEARN=[
+{t:"Weber’s approach",p:[
+"Max Weber (Prussia, studied law) is the founder of interpretative (Weberian) sociology. Key themes: social action, ideal types with Verstehen, authority, bureaucracy and the Protestant ethic.",
+"Causal pluralism: any social phenomenon has multiple co-existing causes, opposing monocausal explanations (e.g. Marx’s economic determinism). Weber admitted his Protestant ethic study explained only one factor.",
+"Verstehen = interpretative understanding: decode the subjective meaning an actor attaches to an action. Two levels: Aktuelles Verstehen (direct observation of what is visible) and Erklärendes Verstehen (explanatory understanding: imaginatively placing yourself in the actor’s situation, i.e. empathy, not sympathy)."],
+c:["Subjective: depends on the researcher’s interpretation and risks bias","Hard to verify scientifically","Durkheim would object: social facts should be studied externally as things"]},
+{t:"Social action and its four types",p:[
+"Social action = a meaningful act that is oriented in its course: the actor attaches subjective meaning, and the act takes account of others’ behaviour.",
+"Social: collective prayer, dining with table manners, winking. Not social: solitary prayer, messy eating alone, involuntary blinking.",
+"1. Affective (emotional): driven by feelings (e.g. a parent slapping a child in rage).",
+"2. Traditional: driven by custom and habit (touching elders’ feet because it is the done thing).",
+"3. Zweckrational (goal-rational, instrumental): goals and means both rationally chosen (studying consistently for civil services).",
+"4. Wertrational (value-rational): goal set by an absolute value such as honour or integrity, with logical means (a bureaucrat refusing a bribe)."],
+c:["Typology is not exhaustive and real actions mix types","Overemphasis on individual meaning, neglecting structure"]},
+{t:"Ideal types",p:[
+"Ideal type = a conceptual model a researcher builds to make sense of complex, chaotic reality. A caricature rather than a photograph, like a school-project solar system.",
+"“Ideal” does not mean morally perfect. It means a mental construct, selecting and exaggerating traits to pure, extreme forms, so no real case matches fully.",
+"Grounded in empirical reality but used as a yardstick for comparison and ranking (e.g. comparing real democracies with the ideal type of democracy), supporting value neutrality.",
+"Other thinkers use ideal types too: Durkheim’s four suicide types and mechanical/organic solidarity."],c:["Distorts reality by exaggeration","Choice of traits can be subjective"]},
+{t:"Rationalisation and disenchantment",p:[
+"Rationalisation = the historical process in which rational action increasingly replaces tradition and emotion. Rationality = ideas and behaviour that are logically coherent and consistent with empirical knowledge.",
+"Disenchantment: the enchanted premodern world (awe of nature, magic) gives way to logic and empirical calculation (e.g. premodern farmer using rituals vs modern farmer using science).",
+"It shapes economy (capitalism run on cost–benefit), administration (bureaucracy), law (codified, systematic) and religion (demystified)."],
+c:["Not a smooth path: religion persists and revives","Warning in the notes: do not write that rationalisation is purely good or that all societies become identical"]},
+{t:"Power and authority",p:[
+"Power = ability to influence or impose one’s will, always relational. Illegitimate power (coercion) is not accepted as fair; legitimate power (authority) is accepted as just and reasonable.",
+"Legality = formal basis in written law. Legitimacy = being perceived as justified. Authority can still use force (police).",
+"Traditional authority: obeyed because it has long existed (monarchy; Aurangzeb as Shah Jahan’s son).",
+"Charismatic authority: based on perceived exceptional, superhuman qualities. Unstable, so it undergoes routinisation of charisma (transforms into tradition or rules).",
+"Rational-legal authority: derived from a legal framework or rational rules (judge, policeman, tax officer).",
+"Real cases are hybrids: Baba Ramdev (charisma + yoga tradition), Indira Gandhi (charisma + legal office + dynasty), parental and teacher authority (tradition + law)."],
+c:["Types overlap in practice","Ignores the role of ideology and class interests in legitimacy (Marxist critique)"]},
+{t:"Bureaucracy",p:[
+"Bureaucracy = hierarchical organisation rationally designed to coordinate many people’s work. Permanent executive; entry through merit.",
+"Ideal-type features: (1) division of labour, (2) hierarchy of offices (orders flow down, information up, accountability to superior), (3) abstract impersonal rules, (4) formal impersonal conduct, (5) qualified appointment and promotion (seniority or merit), (6) full-time paid career, (7) separation of public and private resources.",
+"Technically superior, so bureaucratisation is unstoppable. Even hospitals, schools, corporations and organised religions are bureaucratised. The family is the main exception."],
+c:["Misuse of power by officials","Failure of political control: politicians are laymen who rely on expert bureaucrats who can control information (Yes Minister)","Iron cage of rationality: rigid, inescapable, with “specialists without spirit”","Dysfunctions such as red tape and rigidity (Merton)","Further critiques: Blau, Burns and Stalker, Gouldner, Bennis and feminist critics (see the Mead chapter recap)"]}];
+const CARDS=[
+["Founder of interpretative sociology","Max Weber."],
+["Causal pluralism","Any social phenomenon has multiple co-existing causes, not a single one."],
+["Verstehen","Interpretative understanding of the subjective meaning actors attach to their actions."],
+["Two levels of Verstehen","Aktuelles (direct observation) and Erklärendes (explanatory, empathetic)."],
+["Empathy vs sympathy","Empathy: feeling what the other feels by stepping into their situation. Sympathy: pity from a position of advantage."],
+["Social action","A meaningful act oriented in its course towards others."],
+["Four types of social action","Affective, traditional, zweckrational, wertrational."],
+["Zweckrational vs wertrational","Goal and means both rationally chosen vs goal set by absolute value with logical means."],
+["Ideal type","Pure, exaggerated analytical model used as a yardstick, a caricature not a photograph."],
+["Does ‘ideal’ mean perfect?","No. It means a mental construct built from ideas."],
+["Disenchantment","Replacement of magic, mystery and tradition by logic and empirical knowledge."],
+["Power vs authority","Power = ability to impose will. Authority = legitimate power."],
+["Legality vs legitimacy","Legality = basis in written law. Legitimacy = perceived as fair and just."],
+["Three types of authority","Traditional, charismatic, rational-legal."],
+["Routinisation of charisma","Unstable charisma becomes institutionalised into tradition or rules."],
+["Seven features of Weber’s bureaucracy","Division of labour, hierarchy, impersonal rules, impersonal conduct, qualified appointment/promotion, full-time paid career, separation of public and private."],
+["Blau vs Weber on rules","Deviation from formal rules can raise organisational efficiency."],
+["Burns and Stalker","Mechanistic bureaucracy suits stable environments; organic forms suit dynamic ones."],
+["Iron cage","Rigid, inescapable rational order that suppresses human creativity and emotion."],
+["Which institution remains relatively unbureaucratised?","The family."]];
+const QUIZ=[
+["A bureaucrat refuses a large bribe out of integrity. This is:",["Affective","Traditional","Zweckrational","Wertrational"],3,"The goal (integrity) is an absolute value."],
+["Touching elders’ feet because ‘it is done’ is:",["Traditional","Affective","Zweckrational","Wertrational"],0,"Driven by custom and habit."],
+["Which is NOT social action?",["Collective prayer","Winking at a friend","Involuntary blinking","Eating with table manners"],2,"A biological reflex has no subjective meaning."],
+["Ideal types are best compared to:",["Photographs","Caricatures","Rulebooks","Surveys"],1,"They exaggerate selected traits."],
+["Authority that wears off and then becomes institutionalised is:",["Traditional","Charismatic (routinisation)","Rational-legal","Coercive"],1,"Routinisation of charisma."],
+["Legitimacy differs from legality because it is:",["Written in law","Perceived as fair by the ruled","Enforced by police","Elected"],1,"Legality = formal law basis."],
+["Which is NOT a feature of Weber’s bureaucracy?",["Hierarchy","Impersonal rules","Hereditary appointment","Full-time paid career"],2,"Appointments are by qualification."],
+["Iron cage of rationality refers to:",["A prison","Rigid bureaucratic order stifling human creativity","Capitalist crisis","Caste hierarchy"],1,"Specialists without spirit."],
+["Erklärendes Verstehen is:",["Direct observation","Explanatory, empathetic understanding","Statistical analysis","Moral judgement"],1,"Imaginatively entering the actor’s situation."]];
+const CLOZE=[["Weber’s four social actions: affective, [[traditional]], [[zweckrational]], [[wertrational]]."],["An ideal type is a [[caricature]], not a photograph."],["[[Legitimate]] power is called authority."],["Bureaucracy’s iron cage produces “specialists without [[spirit]]”."]];
+const FIX=[
+["Zweckrational = ‘formal’, Wertrational = ‘substantive’","Weber’s formal vs substantive rationality is a separate distinction about systems. Use zweckrational/wertrational for action and don’t equate them in exams."],
+["“Specialists without spirit, sensualists without heart”","This line is from The Protestant Ethic, not from Weber’s bureaucracy chapters. Safe to quote with the iron cage idea."],
+["“Wimmer constitution”","Transcript error for Weimar Constitution."],
+["Seniority example in notes","Seniority counts years in service, not biological age; the Indian bureaucracy uses seniority-based promotion heavily at lower levels."],
+["Protestant ethic","Listed in the Weber overview, but the detailed notes sit in Lecture 31; a separate module will cover it."],
+["Political examples (Ramdev, Gandhi family, Taliban)","Used only to illustrate hybrid authority. Keep neutral and academic in exam answers."]];
+const MN=[["A-T-Z-W","Four actions: Affective, Traditional, Zweckrational, Wertrational"],["T-C-R","Authority: Traditional, Charismatic, Rational-legal"],["D-H-A-F-Q-P-S","Bureaucracy: Division, Hierarchy, Abstract rules, Formal conduct, Qualified appointment, Paid career, Separation of resources"],["A-E","Verstehen: Aktuelles then Erklärendes"]];
+const WRITE=`<div class="card"><h3>“Weber’s bureaucracy is both a blessing and a curse.” Discuss.</h3><ul><li>Intro: rationalisation → bureaucracy as the rational-legal ideal type</li><li>Body: seven features, technical superiority, impartiality, merit</li><li>Critique: iron cage, misuse of power, weak political control, red tape</li><li>Conclusion: indispensable yet needs accountability (RTI, social audit)</li></ul></div><div class="card"><div class="tag">Tip</div>Link authority types to Indian leaders as hybrids, using neutral language.</div>`;
+FIX.push(
+["Verstehen is not simply empathy","Define it as interpretative understanding of subjective meaning. Distinguish direct observational understanding from explanatory understanding; empathy may assist but does not exhaust the method."],
+["Weber’s social stratification","Add class, status and party as analytically distinct but interacting dimensions of power and life chances. This is a major syllabus and PYQ gap."],
+["Rationality","Distinguish formal rationality (calculability, rules and procedures) from substantive rationality (evaluation against values or ultimate ends)."],
+["Value neutrality and value relevance","Separate the value relevance involved in selecting a research topic from the demand for disciplined value neutrality in empirical analysis."],
+["Causal adequacy","Include causal adequacy at the level of meaning and probability, alongside interpretative understanding; avoid presenting verstehen as a stand-alone substitute for causal explanation."],
+["Protestant Ethic","This is a major Weber topic, not an optional footnote. Add a full account of Calvinism, calling, asceticism, worldly conduct and the spirit of capitalism, with the limits of Weber’s thesis."]);
+return{title:"Max Weber",lec:"Lectures 22–24",LEARN,CARDS,QUIZ,CLOZE,FIX,MN,WRITE}})();
+MODS.parsons=(function(){
+const LEARN=[
+{t:"Parsons: the social system",p:[
+"Talcott Parsons (1902–79, Harvard) was a grand theorist and committed functionalist whose ideas dominated American sociology, peaking in the 1950s. Two frameworks: theory of the social system (UPSC syllabus) and theory of social action (pattern variables are examined).",
+"A system = interrelated parts working together in a coordinated way (not a pile of disconnected parts). Spencer and Durkheim implicitly saw society as a system; Parsons made the approach explicit.",
+"Duncan Mitchell: two or more individuals interacting directly or indirectly in a bounded situation. Parsons: a plurality of individuals interacting in a social situation with an environment, motivated to maximise gratification.",
+"Four characteristics: interaction · social situation · common values and goals · institutionalised roles. Status = structural position; role = behavioural aspect of status; role expectations are internalised through socialisation."],c:[]},
+{t:"AGIL framework",p:[
+"Functional prerequisites = tasks every system must fulfil to survive and stay integrated.",
+"A, Adaptation: acquiring resources from the environment → economy.",
+"G, Goal attainment: setting and pursuing collective goals → polity (government).",
+"I, Integration: coordination, harmony, dispute resolution → legal and judicial system.",
+"L, Latency: pattern maintenance (passing on values) and tension management → fiduciary system (family, religion, education)."],c:[]},
+{t:"Cybernetic hierarchy and moving equilibrium",p:[
+"Four action systems from top to bottom: cultural → social → personality → organismic. High information and control at the top; high energy at the bottom.",
+"Needs flow upward (body → mind → social system → culture for legitimisation). Control and directions flow downward (culture → society → personality → organism).",
+"Social change = moving equilibrium: the system is in equilibrium, an environmental disturbance hits (e.g. technological shift), the economy adapts, other subsystems adjust, and a new equilibrium forms. Change is peaceful, evolutionary and incremental."],
+c:["Cannot explain radical or revolutionary change","Unscientific glorification of American society (e.g. reading high divorce rates as proof of how much Americans value marriage)","Excessive jargon (C. Wright Mills joked he had to translate Parsons into English)","Grand theory built within a Western capitalist context, so universal claims are doubtful"]},
+{t:"Pattern variables",p:[
+"Synthesise macro-functionalism with Weber’s micro focus on social action. Pattern variables = the dilemmas an actor must resolve before acting (five dichotomous choices).",
+"1. Ascription (quality) vs Achievement (performance)",
+"2. Diffuse (wide obligations, e.g. parent) vs Specific (narrow obligations, e.g. teacher or contract)",
+"3. Particularism (special treatment based on relationship) vs Universalism (uniform standard)",
+"4. Affectivity (immediate gratification, e.g. mother–child) vs Affective neutrality (deferred, e.g. doctor–patient)",
+"5. Collectivity (group interest) vs Self (private interest)",
+"Type A (traditional): ascription, diffuse, particularism, affectivity, collectivity. Type B (modern): achievement, specific, universalism, affective neutrality, self. Modernisation = a shift of value orientations from A to B."],
+c:["Dichotomies too rigid: modern societies retain traditional orientations","Linear, Western view of modernisation","Ignores conflict and power"]},
+{t:"Merton: strain theory (core; added from standard sources, not in your PDF)",p:[
+"Social Structure and Anomie (1938). Society sets culturally defined goals (success and wealth, the American Dream) and institutionalised means (education, jobs, legitimate effort).",
+"Anomie for Merton = strain from the disjunction between goals and means. Unlike Durkheim (normlessness in rapid change), it arises from the social structure itself, as lower classes lack legitimate means.",
+"Five adaptations: Conformity (accepts goals and means) · Innovation (accepts goals, rejects means: crime, white-collar crime) · Ritualism (rejects goals, follows means: the rule-bound clerk) · Retreatism (rejects both: addicts, vagrants, hermits) · Rebellion (rejects both and substitutes new ones: revolutionaries).",
+"Reference groups: people compare themselves with groups they belong to or aspire to (anticipatory socialisation, relative deprivation).",
+"Functional paradigm: manifest functions (intended, recognised) vs latent functions (unintended, unrecognised), plus dysfunctions. He rejected three functionalist postulates: functional unity, universal functionalism, indispensability. Middle-range theory sits between grand theory and raw empiricism."],c:[]},
+{t:"Merton: criticisms recorded in your notes (Lecture 18)",p:[
+"The UPSC often asks candidates to apply Merton’s theory to Indian examples, although it was framed for American society.",
+"Innovation = using illegitimate means to get money when institutional means are blocked."],
+c:["Not universal: American context","Albert Cohen: ignores non-utilitarian crime such as vandalism","Assumes equal access to illegitimate opportunity structures (it varies by location and background)","Ignores psychological factors","Cannot explain white-collar crime","Class bias in law enforcement: jails fill with the poor"]}];
+const CARDS=[
+["Two Parsons frameworks","Theory of social system; theory of social action (pattern variables)."],
+["Parsons’ definition of social system","Individuals interacting in a social situation with an environment, motivated to maximise gratification."],
+["Four characteristics of a social system","Interaction, social situation, common values/goals, institutionalised roles."],
+["Status vs role","Status = structural position. Role = behavioural aspect of that status."],
+["AGIL expanded","Adaptation, Goal attainment, Integration, Latency."],
+["Which subsystem handles A, G, I, L?","Economy, polity, legal system, fiduciary (family, religion, education)."],
+["Cybernetic hierarchy (top → bottom)","Cultural, social, personality, organismic."],
+["Direction of needs vs control","Needs flow up from the organism; control flows down from culture."],
+["Moving equilibrium","Change as peaceful, incremental adaptation to environmental inputs ending in a new equilibrium."],
+["Main criticism: change","Cannot explain revolution or radical conflict."],
+["C. Wright Mills on Parsons","Jargon: he had to ‘translate Parsons into English’."],
+["Five pattern variables","Ascription–achievement, diffuse–specific, particularism–universalism, affectivity–neutrality, collectivity–self."],
+["Doctor–patient on pattern variables","Affective neutrality (deferred gratification)."],
+["Modernisation in Parsons","Shift from Type A to Type B value orientations."],
+["Durkheim: egoistic suicide","Very low social integration."],
+["Durkheim: anomic suicide","Very low moral regulation."],
+["Durkheim: altruistic and fatalistic","Altruistic: excessive integration (jauhar, sati, martyrdom). Fatalistic: excessive regulation (prison)."],
+["Merton’s five adaptations","Conformity, innovation, ritualism, retreatism, rebellion."],
+["Merton’s anomie vs Durkheim’s","Merton: strain between cultural goals and legitimate means. Durkheim: normlessness during rapid change."],
+["Innovation, ritualism, retreatism, rebellion in goals–means terms","Innovation: goals yes, means no. Ritualism: goals no, means yes. Retreatism: both no. Rebellion: both rejected and replaced."],
+["Manifest vs latent functions","Manifest: intended and recognised. Latent: unintended and unrecognised."],
+["Cohen’s criticism of Merton","Ignores non-utilitarian crime such as vandalism."]];
+const QUIZ=[
+["The ‘I’ in AGIL is performed by:",["Economy","Polity","Legal system","Family"],2,"Integration → legal and judicial subsystems."],
+["Education and religion belong to which AGIL function?",["Adaptation","Goal attainment","Integration","Latency"],3,"Latency (pattern maintenance) → fiduciary system."],
+["A teacher favouring her own daughter shows:",["Universalism","Particularism","Achievement","Affective neutrality"],1,"Acts on a special relationship."],
+["Doctor staying emotionally detached shows:",["Affectivity","Collectivity","Affective neutrality","Ascription"],2,"Deferred gratification."],
+["Parsons explains change through:",["Class struggle","Moving equilibrium","Anomie","Revolution"],1,"Adaptive, incremental change."],
+["Which is Type B (modern) orientation?",["Ascription","Diffuse","Achievement","Collectivity"],2,"Achievement, specific, universalism, neutrality, self."],
+["High suicide among prisoners is:",["Egoistic","Fatalistic","Altruistic","Anomic"],1,"Excessive regulation."],
+["Sallekhana (Jain fasting) is classified in the notes as:",["Anomic","Egoistic","Altruistic","Fatalistic"],2,"Excessive integration; publicly celebrated."],
+["Criticising Durkheim by using regional data for individual inference is the:",["Ecological fallacy","Halo effect","Tautology","Reification"],0,"Protestant vs Catholic regions fallacy."]];
+QUIZ.push(["A clerk obsessed with rules who has lost sight of goals is:",["Innovation","Ritualism","Retreatism","Rebellion"],1,"Rejects goals, follows means."],["An addict who drops out of society is:",["Retreatism","Innovation","Rebellion","Conformity"],0,"Rejects both goals and means."],["Merton’s anomie arises from:",["Rapid social change","Goal–means disjunction","Excess regulation","Religious decline"],1,"Structural strain."],["Which is a latent function?",["Rain dance intended to bring rain","Group solidarity from the rain dance","A law’s declared purpose","A school’s syllabus"],1,"Unintended and unrecognised."]);
+const CLOZE=[["AGIL: [[Adaptation]], Goal attainment, [[Integration]], [[Latency]]."],["Pattern variables are the [[dilemmas]] an actor resolves before acting."],["Parsons’ change is [[incremental]] and [[peaceful]], not revolutionary."],["Egoistic suicide = low [[integration]]; anomic = low [[regulation]]."]];
+const FIX=[
+["“Dhinda” in the Sholay example","The transcript means Veeru. The example only illustrates anomic or egoistic classification."],
+["“Salon” in the Jain example","Transcript error for Sallekhana (Santhara)."],
+["Parsons “first translated Weber into English”","He translated Weber’s Protestant Ethic (1930) and other works, but not all of Weber. Say ‘introduced Weber to English readers’."],
+["Merton’s core theory","Lectures 16–17 are not in your PDF, so the strain theory was added from standard sources. Reconcile it with your teacher’s class notes and examples."],
+["Indian examples (Kota, farmers)","Used to illustrate suicide types. Keep neutral and avoid claiming a single cause."]];
+const MN=[["A-G-I-L","A Great Idea Lives: Adaptation=Economy, Goal=Polity, Integration=Law, Latency=Family/Religion/Education"],["ADPAC","Ascription, Diffuse, Particularism, Affectivity, Collectivity (Type A traditional)"],["C-I-R-R-R","Merton: Conformity, Innovation, Ritualism, Retreatism, Rebellion"],["C-S-P-O","Cybernetic order: Cultural, Social, Personality, Organismic"]];
+const WRITE=`<div class="card"><h3>Evaluate Parsons’ social system theory</h3><ul><li>Intro: functionalist, grand theorist, system with interrelated parts</li><li>Body: characteristics, AGIL, cybernetic hierarchy, moving equilibrium, pattern variables</li><li>Critique: cannot explain revolution, American bias, jargon, western focus</li><li>Conclusion: useful for structure and modernisation, weak on conflict (link Marx)</li></ul></div>`;
+FIX.push(
+["Parsons and Merton are distinct thinkers","Their theories are now separated into independent Study Lab modules. Retain comparisons only where they clarify a concept, such as Durkheim–Merton anomie."],
+["AGIL applications","Treat economy/polity/legal system/fiduciary institutions as illustrative correspondences, not rigid institutional compartments. One institution may perform several functions."],
+["Merton’s adaptation types","Innovation accepts cultural goals but rejects or uses institutionally proscribed means; rebellion rejects and seeks to replace both goals and means. Avoid reducing innovation only to criminality."],
+["Merton’s latent functions","Distinguish latent functions from unanticipated consequences: the concepts overlap in some cases but are not identical. Consider functional consequences, not merely unintended outcomes."],
+["Merton’s reference group theory","Add membership and non-membership reference groups, positive/negative reference groups, anticipatory socialisation and relative deprivation."],
+["Parsons’ action theory","Add the unit act and voluntaristic theory of action to connect actor, ends, means, conditions and normative orientation."]);
+return{title:"Talcott Parsons",lec:"Lecture 15 + social-system material",LEARN:LEARN.filter(x=>!x.t.startsWith("Merton:")),CARDS:CARDS.filter(x=>!x[0].startsWith("Merton")&&!x[0].startsWith("Innovation, ritualism")&&!x[0].startsWith("Manifest vs latent")&&!x[0].startsWith("Cohen’s criticism")),QUIZ:QUIZ.filter(x=>!x[0].includes("clerk")&&!x[0].includes("addict")&&!x[0].includes("Merton’s anomie")&&!x[0].includes("latent function")),CLOZE,MN:MN.filter(x=>!x[0].startsWith("C-I-R-R-R")),FIX,MN:MN.filter(x=>!x[0].startsWith("C-I-R-R-R")),WRITE}})();
+MODS.mead=(function(){
+const LEARN=[
+{t:"Self: what it is",p:[
+"Self = the ability to view and assess oneself as if from outside. It is reflexive: the self is both subject (who thinks) and object (who is thought about).",
+"Inanimate objects, body parts and lower animals have no self-concept (per the notes). Human infants are not born with one; it is acquired through socialisation.",
+"Mead wrote no book in his lifetime. Students compiled his lectures as Mind, Self and Society."],c:[]},
+{t:"Three stages of the self",p:[
+"1. Preparatory (birth to 2–3 years): imitation of gestures without meaning. No self-concept.",
+"2. Play (2–3 to 5–6 years): the child plays the role of significant others (mother most important, then father, grandparents, doctors). Partial self; understands specific roles.",
+"3. Game (5–6 years onwards): complex games (cricket, hide-and-seek) need understanding every player’s role and the rules. The child develops the generalised other, the organised roles and expectations of society, and attains selfhood.",
+"Role taking: mentally taking the counter-actor’s role to judge one’s own performance. Cooley’s looking-glass self: the self is what you think others think of you."],
+c:["Stages are age-bound and Western; Piaget’s cognitive stages offer a different account","Assumes a single consensual generalised other"]},
+{t:"Communication and symbolic interactionism",p:[
+"Unconscious communication: exchange of gestures and body language, unintended, found in lower animals too (e.g. subtly excluding an unwelcome person).",
+"Conscious communication: exchange of significant symbols (shared meaning on both sides) and language. Uniquely human.",
+"Symbolic interactionism = society as a product of ongoing interaction through shared symbols. Mead never coined the term: his student Herbert Blumer did.",
+"Three premises: (1) people act towards things on the basis of the meanings they hold, (2) meanings arise from social interaction, (3) meanings are modified through interpretation."],
+c:["Over-emphasis on conscious language; first impressions and body language matter","Downplays structures of power"]},
+{t:"The I and the Me; mind",p:[
+"Me: internalised expectations of the generalised other, the ‘society inside’, predictable and conforming (‘what will the four people say?’, char log kya kahenge).",
+"I: the spontaneous, creative, impulsive response to society; the individual’s uniqueness; known only after it is expressed.",
+"Mind = the process of thinking, distinct from the brain. Thinking = an inner conversation between the I and the Me.",
+"Mead reverses the conventional order: society and interaction come first, then the self, then mind. The self is a process, never finished."],
+c:["Structuralist critique: downplays social structures and coercion","Disciplinary integration failure: pleases neither psychologists nor sociologists","Over-focus on conscious communication","Biological blind spot: ignores genes, hormones and biology","I is a vague residual category that is hard to test"]},
+{t:"Weber: bureaucracy critiques from the Lecture 25 recap",p:[
+"Merton (Bureaucratic Structure and Personality): rules become ends in themselves (goal displacement); impersonal conduct causes friction with clients.",
+"Peter Blau: deviation from formal rules can raise efficiency.",
+"Burns and Stalker: bureaucracy (mechanistic) suits stable environments; dynamic environments need organic organisation.",
+"Alvin Gouldner (cement plant study): suitability depends on the nature of the task.",
+"Decisions mirror societal prejudices such as caste bias. Warren Bennis: bureaucracy will give way to temporary systems. Feminist critique: patriarchal. Self-expanding tendency: outdated organisations still persist and grow."],c:[]}];
+const CARDS=[
+["Mead’s definition of self","The ability to view oneself as if from the outside; both subject and object."],
+["Does an infant have a self?","No. It is acquired through socialisation."],
+["Three stages of self","Preparatory, play, game."],
+["Preparatory stage","Imitation of gestures without meaning (birth to 2–3 years)."],
+["Play stage","Taking the role of significant others (2–3 to 5–6 years)."],
+["Game stage","Understanding all roles and rules; development of the generalised other; selfhood attained."],
+["Significant other","A specific person important in one’s life, such as the mother."],
+["Generalised other","The organised roles and expectations of society or the group."],
+["Role taking","Mentally taking the counter-actor’s role to assess one’s own performance."],
+["Looking-glass self (Cooley)","The self as what you think others think of you."],
+["Unconscious vs conscious communication","Gestures and body language, unintended vs significant symbols and language, intended and uniquely human."],
+["Significant symbols","Signs with the same shared meaning for sender and receiver."],
+["Who coined ‘symbolic interactionism’?","Herbert Blumer, Mead’s student."],
+["The Me","Internalised society: conformity, predictable (‘what will people say?’)."],
+["The I","Spontaneous, creative, unpredictable individuality, known only after the act."],
+["Mind according to Mead","The process of thinking, an inner conversation between I and Me."],
+["Mead’s book","Mind, Self and Society, compiled by his students after his death."],
+["Mead’s reversal of the usual order","Society first → self → mind."],
+["Merton on bureaucracy","Goal displacement: rules become ends in themselves."],
+["Burns and Stalker","Mechanistic organisations suit stable environments; organic suit dynamic ones."]];
+const QUIZ=[
+["A child pretending to be a doctor is in the:",["Preparatory stage","Play stage","Game stage","Adult stage"],1,"Takes the role of a significant other."],
+["Understanding all roles and rules in cricket indicates the:",["Preparatory stage","Play stage","Game stage","Imitation stage"],2,"Generalised other develops."],
+["‘What will the four people say?’ reflects:",["The I","The Me","Anomie","Praxis"],1,"The internalised generalised other."],
+["Thinking is, for Mead:",["Brain activity","Conversation between I and Me","Role distance","Imitation"],1,"Mind is a process, not brain matter."],
+["Who coined ‘symbolic interactionism’?",["Mead","Cooley","Blumer","Goffman"],2,"Herbert Blumer."],
+["Unintended body language is:",["Conscious communication","Unconscious communication","Significant symbols","Language"],1,"Gestures, shared with animals."],
+["Looking-glass self is associated with:",["Cooley","Dewey","Weber","Parsons"],0,"C. H. Cooley."],
+["Which is NOT a criticism of Mead in the notes?",["Downplays structure","Biological blind spot","Over-focus on conscious communication","Ignores language entirely"],3,"Language is central to Mead."],
+["Burns and Stalker argue bureaucracy suits:",["Any environment","Dynamic environments","Stable environments","Only the private sector"],2,"Mechanistic form for stable environments."]];
+const CLOZE=[["Stages: preparatory, [[play]], [[game]]."],["The [[Me]] is society inside; the [[I]] is spontaneous."],["Thinking is an inner [[conversation]] between I and Me."],["The term symbolic interactionism was coined by [[Blumer]]."]];
+const FIX=[
+["Notes say lower animals have no self-concept","Gordon Gallup’s mirror test (1970) found chimpanzees recognise themselves, so say ‘Mead held that only humans develop a reflexive social self’ rather than that animals have no self-concept."],
+["First impressions in the first 40–50 seconds","A lecturer’s illustration, not from Mead. In answers, say that non-verbal communication is powerful, without quoting figures."],
+["“Stocker” in the transcript","Burns and Stalker is correct. The notes already correct it."],
+["Cooley’s looking-glass self","Cooley preceded and influenced Mead. Credit Cooley for that concept."],
+["Notes call the I ‘completely unpredictable’","Mead said it is unpredictable until acted out, but is still a response to the Me. Avoid saying it is separate from society."]];
+const MN=[["P-P-G","Preparatory (imitation), Play (significant others), Game (generalised other)"],["I = Impulsive, Me = Moral","I breaks norms; Me obeys the generalised other"],["S-S-M","Society → Self → Mind (Mead’s order)"]];
+const WRITE=`<div class="card"><h3>“The self is a social product.” Examine Mead’s view.</h3><ul><li>Intro: Mead, symbolic interactionism, Mind, Self and Society</li><li>Body: self as subject and object, three stages, generalised other, role taking, I and Me, mind</li><li>Critique: structuralist, biological, unconscious communication, Goffman and Giddens extensions</li><li>Conclusion: self as an ongoing process shaped by interaction and structure</li></ul></div>`;
+const CRIT=[
+["Self, stages and role taking",[
+["Charles Cooley (Human Nature and the Social Order, 1902)","Predecessor: the looking-glass self. Mead added role taking and the generalised other."],
+["Jean Piaget","Child development follows cognitive stages (sensorimotor to formal operational), not primarily social role stages."],
+["Sigmund Freud","Unconscious drives and early childhood shape the self; Mead’s Me/I downplays the unconscious (cf. id/superego)."],
+["W. E. B. Du Bois (The Souls of Black Folk, 1903)","Double consciousness: subordinate groups face conflicting generalised others, which challenges Mead’s consensual society."],
+["Gordon Gallup (1970)","Mirror self-recognition in chimpanzees challenges the claim that only humans have a self."]]],
+["Symbolic interactionism and structure",[
+["Herbert Blumer (Symbolic Interactionism, 1969)","Systematised Mead but insisted on qualitative, interpretive methods."],
+["Manford Kuhn (Iowa school)","Wanted measurable self-concepts (Twenty Statements Test), criticising Blumer’s untestable concepts."],
+["Erving Goffman (The Presentation of Self in Everyday Life, 1959)","Extends Mead with dramaturgy and impression management; the self as performance."],
+["Sheldon Stryker (1980)","Structural symbolic interactionism: roles and identities are embedded in social structure, answering the structuralist critique."],
+["Anthony Giddens (Modernity and Self-Identity, 1991)","The self as a reflexive project, shaped by power and institutions in late modernity."],
+["Jürgen Habermas","Used Mead’s intersubjectivity in his theory of communicative action."],
+["Judith Butler (Gender Trouble, 1990)","Selves are performatively constituted by norms, questioning a stable inner I."]]]];
+return{title:"G.H. Mead",lec:"Lecture 25",LEARN,CARDS,QUIZ,CLOZE,FIX,MN,WRITE,CRIT}})();
+// Merton is separated from Parsons for independent syllabus tracking and answer practice.
+MODS.merton=(function(){
+const LEARN=[
+{t:"Middle-range theory and functional analysis",p:["Merton argued for theories of the middle range: theories intermediate between broad, highly abstract systems and narrow empirical generalisations. They are sufficiently limited to be testable and sufficiently general to explain recurring social patterns.","Functional analysis examines the consequences of social practices and institutions for specified individuals, groups or social systems. The same practice may be functional for one group and dysfunctional for another.","Manifest functions are intended and recognised consequences; latent functions are unintended and generally unrecognised consequences. Dysfunctions undermine adaptation or adjustment. Non-functions are consequences irrelevant to the system under consideration.","Merton challenged three postulates associated with earlier functional anthropology: functional unity, universal functionalism and indispensability. Functional alternatives or equivalents may perform similar functions."],c:["Functional analysis can become conservative if it assumes that existing institutions must be beneficial.","It can be difficult to identify the relevant system and determine for whom a consequence is functional."]},
+{t:"Social structure and anomie / strain theory",p:["In Social Structure and Anomie (1938), Merton links deviance to a disjunction between culturally prescribed goals and institutionally legitimate means of achieving them.","Conformity: accepts cultural goals and institutional means. Innovation: accepts goals but rejects or bypasses legitimate means. Ritualism: scales down or abandons cultural goals while continuing to comply with institutional means. Retreatism: rejects both goals and means. Rebellion: rejects and seeks to replace existing goals and means with alternatives.","Merton’s account is structural: unequal access to legitimate opportunities generates pressure, so deviance cannot be explained simply as individual pathology.","Distinguish Merton’s structural strain from Durkheim’s anomie. Durkheim emphasises weakened or inadequate moral regulation; Merton emphasises a culturally structured gap between goals and legitimate means."],c:["Cohen highlights non-utilitarian delinquency and status frustration.","Cloward and Ohlin add unequal access to illegitimate opportunity structures.","The original formulation is rooted in the American success-goal context and requires careful adaptation rather than mechanical transfer to India."]},
+{t:"Reference group theory",p:["A reference group is a group used by individuals as a standard for self-evaluation, attitude formation or conduct. It need not be a group to which the individual belongs.","Membership and non-membership reference groups may both shape aspirations and identity. Positive reference groups provide standards to emulate; negative reference groups provide standards to reject.","Anticipatory socialisation occurs when individuals adopt values and behaviour associated with a group they hope to join. Relative deprivation can arise when people compare their situation with a reference group and perceive a disadvantage.","Contemporary application: online communities, influencers and aspirational digital networks can become reference points for identity, consumption and life choices."],c:["Reference groups are not universally influential in the same way; class, gender, age, culture and access to media shape comparison groups."]},
+{t:"Role-set, status-set and related concepts",p:["A status-set is the collection of statuses occupied by an individual; a role-set is the complement of role relationships attached to a single status.","Role strain arises from conflicting expectations within a role-set. Status inconsistency refers to a mismatch between ranked dimensions of status.","Self-fulfilling prophecy: a false definition of a situation evokes behaviour that makes the originally false conception come true.","Unanticipated consequences of purposive social action are outcomes that actors did not intend or foresee; they should not be treated as identical to latent functions."],c:[]}
+];
+const CARDS=[["Middle-range theory","Testable theories between grand theory and narrow empirical generalisations."],["Manifest vs latent functions","Manifest: intended and recognised. Latent: unintended and unrecognised."],["Merton’s three rejected postulates","Functional unity, universal functionalism, indispensability."],["Five modes of adaptation","Conformity, innovation, ritualism, retreatism, rebellion."],["Innovation","Accepts cultural goals; rejects or bypasses legitimate means."],["Ritualism","Abandons or scales down goals; continues institutional means."],["Retreatism","Rejects both goals and means."],["Rebellion","Rejects and seeks to replace both goals and means."],["Reference group","A group used as a standard for evaluation, identity or conduct; may be non-membership."],["Anticipatory socialisation","Adopting values and behaviour of a group one hopes to join."],["Role-set","The complement of role relationships attached to one status."],["Self-fulfilling prophecy","A false definition of a situation evokes behaviour that makes it come true."],["Unanticipated consequences","Outcomes not intended or foreseen by actors; not identical to latent functions."]];
+const QUIZ=[["A person accepts wealth as a goal but uses prohibited means:",["Conformity","Innovation","Ritualism","Retreatism"],1,"Innovation accepts goals but rejects legitimate means."],["A person rejects existing goals and means and proposes alternatives:",["Ritualism","Retreatism","Rebellion","Conformity"],2,"Rebellion substitutes a new system of goals and means."],["Which is a latent function?",["An intended policy objective","An unintended and unrecognised consequence","A stated legal purpose","A declared target"],1,"Latent functions are unintended and unrecognised."],["Merton’s middle-range theory lies between:",["Marx and Weber","Grand theory and narrow empirical generalisation","Qualitative and quantitative methods","Micro and macro only"],1,"It connects empirically testable propositions with broader theory."],["The role-set refers to:",["All statuses held by a person","Role relationships attached to one status","All groups in a society","A reference group"],1,"Status-set is the collection of statuses; role-set is linked roles around one status."]];
+const CLOZE=[["Merton’s five adaptations: [[conformity]], [[innovation]], [[ritualism]], [[retreatism]], [[rebellion]]."],["Manifest functions are [[intended]] and [[recognised]]; latent functions are [[unintended]] and [[unrecognised]]."],["Merton’s anomie is a gap between cultural [[goals]] and institutionalised [[means]]."]];
+const FIX=[["Merton’s anomie vs Durkheim’s","Do not use the terms interchangeably. Durkheim: inadequate regulation/normlessness; Merton: structural strain between culturally valued goals and legitimate means."],["Latent functions vs unintended consequences","A latent function is an unintended, unrecognised consequence that has a functional consequence for a specified unit. Unanticipated consequences is a broader category."],["Examples of adaptation","Avoid labelling all informal or illegal economic activity as innovation without showing acceptance of dominant goals and rejection of legitimate means."],["Reference group","Include non-membership groups and negative reference groups, not only aspirational groups."]];
+const MN=[["C-I-R-R-R","Conformity · Innovation · Ritualism · Retreatism · Rebellion"],["G-M-F","Goals + Means → Merton’s strain"],["M-L-D","Manifest · Latent · Dysfunction"]];
+const WRITE=`<div class="card"><h3>Practice frame: Critically examine Merton’s theory of deviance</h3><ul><li><b>Introduction:</b> Social Structure and Anomie; structural strain between cultural goals and institutionalised means.</li><li><b>Explanation:</b> Five adaptations, with a goals–means matrix and carefully chosen examples.</li><li><b>Evaluation:</b> Cohen’s status frustration; Cloward–Ohlin’s differential opportunity; Sutherland/Becker as alternative explanations; limits of American context.</li><li><b>Application:</b> Apply only after identifying the culturally valued goal, legitimate means and structural blockage in the Indian example.</li><li><b>Conclusion:</b> Deviance is socially patterned, not simply an individual moral failure.</li></ul></div>`;
+return{title:"Robert K. Merton",lec:"Separated and expanded from Lecture 18 + standard theory",LEARN,CARDS,QUIZ,CLOZE,FIX,MN,WRITE}})();
+
+MODS.durkheim.CRIT=[
+["Religion",[
+["Evans-Pritchard (Theories of Primitive Religion, 1965)","Durkheim relied on second-hand accounts (Spencer and Gillen) of the Arunta, whose data were disputed; the Arunta are not the ‘simplest’ society, and totemism is not the origin of religion."],
+["Lévi-Strauss (Totemism, 1962)","Totemism is an artificial category; totem systems are classification schemes of thought, not worship of society."],
+["Malinowski","Religion also works at the individual level, relieving anxiety at crises like death, so functions are not only collective effervescence."],
+["Marx and Weber","Marx: religion legitimises class power. Weber: religious ideas can drive social change (Protestant ethic), not just reflect social solidarity."],
+["Robert Bellah (Civil Religion in America, 1967)","Supportive extension: civic religion is visible in modern nations (rituals, symbols of the state)."]]],
+["Division of labour and anomie",[
+["Marxist critique","Conflict, exploitation and power are underplayed. Forced division of labour is treated as an abnormal ‘pathology’, though it is built into capitalism."],
+["Giddens","Durkheim’s evolutionary scheme is too smooth: both solidarities coexist in all societies and law is not a pure index of solidarity."],
+["Lukes (Émile Durkheim: His Life and Work, 1973)","Durkheim’s moral individualism is hard to square with his stress on collective constraint; his remedies (guilds) are conservative."]]],
+["Social facts and suicide",[
+["Jack Douglas (Social Meanings of Suicide, 1967)","Official statistics are social constructs, shaped by how officials define deaths. Interpretive meanings of suicide must be studied."],
+["J. Maxwell Atkinson (Discovering Suicide, 1978)","Coroners’ and officials’ categorisation decides what counts as suicide (ethnomethodology)."],
+["W. S. Robinson (1950)","Named the ecological fallacy, the error of inferring individual behaviour from group data."],
+["Whitney Pope (Durkheim’s Suicide, 1976)","Re-analysis challenges Durkheim’s data and the religion–suicide link."],
+["Maurice Halbwachs (1930)","Defended and refined the social explanation using better data."],
+["Weber and Giddens","Methodological individualism: meaning and agency matter; structure alone is not enough (structuration)."]]]];
+MODS.marx.CRIT=[
+["Historical materialism",[
+["Karl Popper (The Poverty of Historicism, 1957)","Marx’s laws of history are unfalsifiable historicism, with prophecy dressed up as science."],
+["Max Weber","Ideas and religion help shape economic life, countering economic determinism."],
+["Antonio Gramsci","Superstructure is not a mere reflection: hegemony (cultural leadership) sustains capitalism and must be contested."],
+["Louis Althusser","Relative autonomy of the superstructure; the economy determines only ‘in the last instance’."]]],
+["Class and capitalism",[
+["Ralf Dahrendorf (Class and Class Conflict in Industrial Society, 1959)","Decomposition of capital and labour; classes are defined by authority relations, not ownership alone."],
+["Erik Olin Wright","Contradictory class locations (managers, professionals) show classes are not polarised."],
+["E. P. Thompson (The Making of the English Working Class, 1963)","Class is a lived, historical process, not just a structural position."],
+["Jürgen Habermas","Late capitalism faces legitimation crises, and Marx neglected communication and the public sphere."]]],
+["Alienation",[
+["Harry Braverman (Labor and Monopoly Capital, 1974)","Supports Marx: deskilling and Taylorism intensify alienation."],
+["Robert Blauner (Alienation and Freedom, 1964)","Alienation varies with technology: highest on assembly lines, lower in craft and continuous-process work."],
+["Frankfurt School and Lukács","Extended alienation to culture and consciousness (reification, culture industry)."]]],
+["Asiatic mode and praxis",[
+["Karl Wittfogel (Oriental Despotism, 1957)","Elaborated the hydraulic hypothesis, though with an anti-Soviet agenda."],
+["Indian Marxist historians (e.g. R. S. Sharma, Irfan Habib)","Pre-colonial India was not stagnant or classless; they argue for Indian feudalism and village differentiation."],
+["Edward Said (Orientalism, 1978)","Asiatic stagnation reflects Eurocentric representations of the East."]]]];
+MODS.weber.CRIT=[
+["Methodology: Verstehen, social action, ideal types",[
+["Alfred Schutz (Phenomenology of the Social World, 1932)","Weber never analysed how meaning is intersubjectively constituted; Schutz built a phenomenological foundation."],
+["Émile Durkheim (contrast)","Social facts have an objective existence; individual-meaning approaches risk subjectivity."],
+["Parsons (Structure of Social Action, 1937)","Absorbed Weber’s voluntarism but folded it into a systems framework."],
+["Positivists and critical theorists","Ideal types and value-neutrality are doubted: selecting traits is value-laden."]]],
+["Rationalisation",[
+["Frankfurt School (Horkheimer and Adorno, Dialectic of Enlightenment, 1944)","Extended Weber: instrumental reason dominates and domination hides behind rationality."],
+["Jürgen Habermas (Theory of Communicative Action, 1981)","Weber reduced rationality to the purposive-instrumental kind; communicative rationality is left out."],
+["Zygmunt Bauman (Modernity and the Holocaust, 1989)","Bureaucratic rationality can enable atrocity by separating means from moral ends."]]],
+["Power and authority",[
+["Steven Lukes (Power: A Radical View, 1974)","Weber’s power as getting compliance misses agenda-setting and ideological (third-dimension) power."],
+["Marxists (e.g. Poulantzas)","Legitimacy rests on class interests and ideology, not only belief in legality."]]],
+["Bureaucracy",[
+["Robert Merton (Bureaucratic Structure and Personality, 1940)","Over-conformity produces trained incapacity, ritualism and goal displacement."],
+["Robert Michels (Political Parties, 1911)","The iron law of oligarchy: organisations concentrate power in a leadership."],
+["Peter Blau and Alvin Gouldner","Informal groups matter (Blau); Gouldner’s Patterns of Industrial Bureaucracy shows mock, representative and punishment-centred types."],
+["Michel Crozier (The Bureaucratic Phenomenon, 1964)","Rules create vicious circles of rigidity and resistance to change."],
+["Joan Acker (1990)","Bureaucracy is not neutral: jobs and hierarchies are gendered."]]]];
+MODS.parsons.CRIT=[
+["Social system and AGIL",[
+["David Lockwood (1956)","Distinguishes system integration from social integration; Parsons ignores conflicts of interest between groups."],
+["Ralf Dahrendorf (Out of Utopia, 1958)","Parsonian society is a utopia of consensus; real society rests on constraint and conflict."],
+["C. Wright Mills (The Sociological Imagination, 1959)","Grand theory is abstraction detached from history and power."],
+["Alvin Gouldner (The Coming Crisis of Western Sociology, 1970)","Parsons legitimised the postwar welfare-state order, so his sociology is conservative."],
+["George Homans (Bringing Men Back In, 1964)","Social systems explanations overlook individual choice and exchange."],
+["Harold Garfinkel","Parsons’ actors are ‘cultural dopes’ who simply internalise norms."],
+["Jeffrey Alexander (Neofunctionalism)","Defence and reformulation, adding conflict and change."]]],
+["Pattern variables and modernisation",[
+["Joseph Gusfield (Tradition and Modernity, 1967)","The tradition–modernity dichotomy is misplaced: traditions adapt and coexist with modern forms."],
+["Dependency and world-system theorists (Frank, Wallerstein)","Modernisation theory ignores colonial exploitation, so ‘development’ is not an internal value shift."],
+["Indian studies (e.g. Milton Singer, Yogendra Singh)","Indian modernisation blends tradition and modernity; caste and kinship persist and adapt."]]],
+["Merton on deviance",[
+["Albert Cohen (Delinquent Boys, 1955)","Delinquency is often non-utilitarian and subcultural (status frustration), not just money-seeking."],
+["Richard Cloward and Lloyd Ohlin (Delinquency and Opportunity, 1960)","Differential illegitimate opportunity structures: access to crime is unequal as well."],
+["Edwin Sutherland (1939, 1949)","Differential association: deviance is learnt; white-collar crime shows crime is not just a lower-class phenomenon."],
+["Howard Becker (Outsiders, 1963)","Labelling: deviance is the outcome of social reaction, not an intrinsic act."],
+["Travis Hirschi (Causes of Delinquency, 1969)","Control theory: ask why people conform, not why they deviate."],
+["Taylor, Walton and Young (The New Criminology, 1973)","Marxist critique: law and crime reflect power and capitalism."],
+["Robert Agnew (1992) and Messner and Rosenfeld (1994)","Extensions: general strain theory and the American Dream as an institutional driver of crime."]]]];
+// Topic-specific syllabus map, PYQs and applied links. PYQ wording below is transcribed from a topic-wise Paper I compilation (2013–2025); check the original UPSC paper before reproducing punctuation.
+const EXTRA={
+ durkheim:{syllabus:["Sociological Thinkers: Durkheim — social fact, suicide, division of labour, religion and society"],pyq:[
+[2025,"How do theories of Marx, Weber and Durkheim differ in understanding religion? Explain."],[2024,"Describe various characteristics of a social fact. How is rate of suicide a social fact according to Durkheim?"],[2022,"Durkheim argued that society is more than the sum of individual acts. Discuss."],[2022,"Critically examine how Durkheim and Merton explicate Anomie."],[2022,"Critically examine the relevance of Durkheim’s views on religion in contemporary society."],[2021,"Explain whether Durkheim’s theory of Division of Labour is relevant in the present-day context."],[2020,"Critically analyse Durkheim’s views on elementary forms of religious life and role of religion. Also discuss the consequences of religious revivalism in contemporary society."],[2020,"What are the problems in observing social facts in Durkheim’s views?"],[2018,"Explain Durkheim’s basic arguments on suicide. Can you analyse high suicide rates of contemporary Indian society with Durkheim’s theory?"],[2018,"In what way did Durkheim perceive religion as functional to society?"],[2017,"Discuss distinct sociological method adopted by Emile Durkheim in his study of ‘suicide’."],[2015,"Elaborate the views of Durkheim on The Elementary Forms of Religious Life."],[2014,"According to Durkheim, the essence of religion in modern society is the same as religion in primitive society."],[2013,"Compare Karl Marx with Emile Durkheim with reference to the framework of division of labour."],[2013,"Write a short note on Sacred and Profane."]],applications:["Platform work and occupational interdependence: organic solidarity, regulation and anomic division of labour.","Professional associations and gig-worker collectives as possible institutions of moral regulation; assess limits and representativeness.","Civic rituals, national ceremonies and collective effervescence; distinguish solidarity from exclusionary nationalism.","Student distress and farmer distress: use integration/regulation as analytical dimensions, never as single-cause diagnoses.","Religious festivals and online collective rituals: collective effervescence, boundaries and social cohesion."],practice:["Compare Durkheim’s and Marx’s explanations of division of labour. (20 marks — practice)","Explain the distinction between anomic and forced division of labour with contemporary illustrations. (10 marks — practice)","Is religion indispensable for social solidarity in modern society? Critically examine Durkheim. (20 marks — practice)"]},
+ marx:{syllabus:["Sociological Thinkers: Marx — historical materialism, mode of production, alienation, class struggle and capitalism"],pyq:[[2026,"Describe the impact of capitalist mode of production on society."],[2025,"Highlight the main features of historical materialism as propounded by Marx. How far is this theory relevant in understanding contemporary societies? Explain."],[2024,"Critically explain the salient features of alienation as propounded by Karl Marx."],[2023,"What is historical materialism? Examine its relevance in understanding contemporary societies."],[2021,"Critically examine the dialectics involved in each mode of production as propounded by Karl Marx."],[2020,"Critically assess the Marxian Theory of Alienation."],[2019,"What is the Marxist concept of Fetishism of Commodities?"],[2018,"According to Marx, how are human beings alienated from their human potential and what does he suggest to change this?"],[2017,"Analyse Marxian conception of historical materialism as a critique of Hegelian dialectics."],[2016,"Evaluate Marx’s ideas on mode of production."],[2014,"Identify the similarities and differences between Marx’s theory of alienation and Durkheim’s theory of anomie."],[2014,"According to Marx, capitalism transforms even the personal relationships between men and women. Critically examine with illustrations from the contemporary Indian context."],[2013,"Analyse the salient features of historical materialism."]],applications:["Gig and platform work: control over labour process, algorithmic management, surplus extraction and alienation.","IT and service work: autonomy, surveillance, performance metrics, deskilling/reskilling and alienation.","Consumer culture: commodity fetishism, branding and concealment of labour relations in supply chains.","Land acquisition and displacement: primitive accumulation as an analytical lens, used with historical specificity.","Class formation in India: informal workers, contract labour, middle classes and contradictory class locations."],practice:["Assess the relevance of historical materialism for understanding contemporary digital capitalism. (20 marks — practice)","Distinguish alienation from exploitation and commodity fetishism. (10 marks — practice)","Does capitalism transform intimate and family relationships? Examine Marx’s proposition with Indian illustrations. (20 marks — practice)"]},
+ weber:{syllabus:["Sociological Thinkers: Weber — social action, ideal types, authority, bureaucracy, rationalisation, Protestant ethic and social stratification"],pyq:[[2025,"How does Weber’s Verstehen address the objectivity-subjectivity debate in sociology?"],[2024,"How is power different from authority? Discuss various types of authorities as theorized by Max Weber."],[2024,"Describe the main idea of Max Weber’s book, The Protestant Ethic and the Spirit of Capitalism as a critique of Marxism."],[2023,"Is Weber’s idea of bureaucracy a product of the historical experiences of Europe? Comment."],[2023,"Explain Max Weber’s theory of social stratification. How does Weber’s idea of class differ from that of Marx?"],[2021,"Do you agree with Max Weber’s idea that bureaucracy has the potential to become an iron cage? Justify your answer."],[2021,"Critically examine Max Weber’s theory of Social Stratification."],[2020,"Ideal Types of Max Weber are mental constructs; they do not correspond to reality. Give your views."],[2019,"Discuss the importance of interpretative understanding of social phenomena and explain its limitations."],[2018,"Distinguish between fact and value in Weber’s Protestant Ethic and Spirit of Capitalism."],[2016,"Examine Max Weber’s method of maintaining objectivity in social research."],[2015,"Which concept did Weber use to analyse the forms of legitimate domination?"],[2015,"Discuss the role of Calvinist ethic in the development of Capitalism."],[2014,"How does Weber use the notion of ideal types in his theory of bureaucracy?"],[2013,"Examine the salient features of Weberian bureaucracy."]],applications:["Algorithmic management: formal rationality, calculability, surveillance and the limits of rule-based decision-making.","Digital platforms and status groups: life chances, status honour and market position; do not reduce stratification to income alone.","Civil services and public administration: ideal-type bureaucracy, merit, hierarchy, impersonality and dysfunctions.","Religious ethics and economic conduct: use Weber’s argument comparatively, not as a monocausal explanation of capitalism.","Authority in organisations and political institutions: distinguish power from legitimate domination."],practice:["Critically examine the relevance of Weber’s concept of rationalisation in contemporary society. (20 marks — practice)","Distinguish class, status and party in Weber’s theory of stratification. (10 marks — practice)","Can bureaucracy remain technically efficient and democratically accountable? Discuss through Weber. (20 marks — practice)"]},
+ parsons:{syllabus:["Sociological Thinkers: Parsons — social system, pattern variables, functional prerequisites and social change"],pyq:[[2022,"Critically analyse Parsons’ views on society as a social system."],[2021,"Do you think Talcott Parsons gave an adequate theory of social change? Justify your answer."],[2020,"Analyse the relevance of Pattern Variables in the study of Social change."],[2018,"How can Parsons’ AGIL framework be used to analyse key problems in a society? Discuss."],[2017,"Critically analyse Talcott Parsons’ conception of Pattern Variables."],[2016,"Describe the functional prerequisites of social system as given by Talcott Parsons. Examine in the context of a university as a social system."],[2015,"How is social equilibrium mentioned in Parsonian framework?"],[2015,"Examine the relevance of Parsonian Social systems in a present society?"]],applications:["Universities as social systems: adaptation, goal attainment, integration and latency; identify tensions between functions.","Welfare state and public institutions: system integration versus social integration; use Lockwood’s distinction.","Rapid technological change: assess whether adaptive upgrading explains change adequately or underplays conflict.","Tradition and modernity in India: question rigid pattern-variable binaries; use Yogendra Singh and empirical illustrations."],practice:["Can Parsons’ theory explain conflict-driven and revolutionary social change? Critically examine. (20 marks — practice)","Apply AGIL to a contemporary university and identify dysfunctions. (10 marks — practice)","Are pattern variables useful for analysing Indian modernisation? Discuss limitations. (20 marks — practice)"]},
+ merton:{syllabus:["Sociological Thinkers: Merton — manifest and latent functions, reference groups, anomie, deviance, middle-range theory"],pyq:[[2025,"Can Merton’s reference group theory be relevant in understanding identity making in digital world? Explain."],[2023,"Is reference group theory a universally applicable model? Elucidate."],[2022,"Critically examine how Durkheim and Merton explicate Anomie."],[2021,"With suitable examples, explain how conformity and deviance coexist in a society as propounded by R.K. Merton."],[2020,"What are Merton’s reactions to the functionalism of social anthropologists? Bring out the limitations of latent functions."],[2019,"What according to Merton, is the difference between unanticipated consequences and latent functions? Give examples."],[2019,"How according to Merton, are deviant subcultures generated?"],[2018,"What is the difference between the anomie in Merton and Durkheim? Explain."],[2016,"Analyse the manifest and latent functions of security of tenure of bureaucrats in the light of Merton’s theory."],[2015,"Anomie is rooted in social structure. Explain with reference to R.K. Merton’s contribution."],[2014,"How could one use Merton’s concept of deviance to understand traffic problems in urban area?"],[2014,"Using Merton’s concept of manifest and latent functions, explain the persistence of corruption in Indian society."],[2014,"How can we use reference group theory to understand fashion in society?"]],applications:["Digital identity and influencers: aspirational/non-membership reference groups, comparison and relative deprivation.","Competitive examinations: culturally valued success goals and unequal access to legitimate means; avoid equating all failure with deviance.","Corruption: distinguish manifest policy goals, latent consequences and dysfunctions for different groups.","Urban traffic: analyse rule-breaking through goals, means and institutional arrangements rather than moralising individuals.","Deviant subcultures: combine Merton with Cohen and Cloward–Ohlin to explain status frustration and opportunity structures."],practice:["Differentiate Merton’s anomie from Durkheim’s anomie and assess their contemporary relevance. (20 marks — practice)","Explain how reference groups shape identity in the digital age. (10 marks — practice)","Distinguish latent functions from unanticipated consequences with suitable examples. (10 marks — practice)"]},
+ mead:{syllabus:["Sociological Thinkers: Mead — self, mind, society, I and Me, play stage, game stage and generalised other"],pyq:[[2024,"Explain G.H. Mead’s idea of development of self through the generalised other."],[2022,"According to Mead the idea of self develops when the individual becomes self-conscious."],[2019,"According to Mead, ‘We play a key role in our own socialisation.’ Explain."],[2018,"Do you think I and Me are central terms in Mead’s work?"],[2015,"Self and Society are twin-born. Examine the statement of Mead."],[2014,"Using Mead’s theory of symbolic interactionism, discuss the stages in the formation of gender identity."],[2013,"Critically analyse the contributions of G.H. Mead to symbolic interactionism."]],applications:["Gender socialisation: role-taking, significant others, generalised other and the reproduction or contestation of gender norms.","Digital selves: online audiences and imagined communities as reference points; connect Mead with Goffman and contemporary identity research.","Education and peer groups: play/game stages as a framework for role-taking and learning shared rules.","Social movements: collective identity and the negotiation of meanings through symbols and interaction."],practice:["Explain how the generalised other contributes to the development of self. (10 marks — practice)","Is the self merely a reflection of society? Critically examine Mead. (20 marks — practice)","Apply Mead’s framework to the formation of gender identity. (20 marks — practice)"]}
+};
+// Additional syllabus-critical theory added after preserving the original lecture summaries.
+MODS.weber.LEARN.push(
+{t:"Social stratification: class, status and party",p:["Class is grounded in market situation and life chances: people with similar opportunities to obtain goods, income and position share a class situation. Class is not automatically a community or a political actor.","Status groups are based on social honour, lifestyle, social esteem and patterns of social closure. Status may reinforce or cut across class position.","Party refers to organised action aimed at acquiring social power and influencing communal action. Parties may represent class or status interests but are not reducible to either.","Weber’s multidimensional approach contrasts with a purely ownership-based account: class, status and party are analytically distinct but can interact."],c:["Avoid treating class, status and party as sealed compartments; empirical groups may overlap."]},
+{t:"The Protestant Ethic and the Spirit of Capitalism",p:["Weber examined an elective affinity between certain forms of ascetic Protestantism, especially Calvinism, and the disciplined conduct associated with the spirit of modern capitalism.","The doctrine of predestination generated anxiety about salvation; worldly success could be interpreted as a possible sign of election, encouraging disciplined work, methodical conduct and restraint in consumption.","The calling transformed everyday occupational labour into a religious duty. Ascetic self-discipline and saving helped create conditions favourable to capital accumulation.","Weber did not claim that Protestantism single-handedly caused capitalism. He offered a historical and interpretative explanation of one cultural contribution, alongside legal, political, economic and institutional conditions."],c:["R. H. Tawney and other historians question chronology and causal emphasis; critics also challenge the evidence and generalisability of the thesis."]},
+{t:"Rationalisation and types of rationality",p:["Rationalisation is the long-term expansion of calculation, predictability, formal rules, specialised administration and control in social life.","Formal rationality evaluates action through calculable rules, procedures and technical efficiency. Substantive rationality evaluates action against ethical, political or other ultimate values.","Instrumental or means–ends rationality selects efficient means to given ends; value-rational action is oriented to the intrinsic value of an act, regardless of success.","Disenchantment refers to the declining explanatory and practical authority of magical and religious worldviews as calculation and scientific explanation expand. Rationalisation can increase efficiency while constraining freedom."],c:["Do not collapse all forms of rationality into bureaucratic efficiency; Weber’s typology is more differentiated."]}
+);
+MODS.parsons.LEARN.push({t:"Voluntaristic theory of action and unit act",p:["Parsons sought to mediate between positivism and idealism through a voluntaristic theory of action: actors pursue ends, choose means, act under conditions and are oriented by norms and values.","The unit act is the elementary analytical unit: an actor, an end, a situation (conditions and means) and a normative orientation. Action is not reducible either to external determination or unconstrained choice.","The social system is sustained through institutionalised roles and shared value orientations, transmitted through socialisation and supported by social control."],c:["Critics argue that Parsons overstates normative consensus and underplays power, conflict and interpretive agency."]});
+MODS.marx.LEARN.push({t:"Primitive accumulation and the transition to capitalism",p:["Primitive accumulation describes the historical processes that separate producers from the means of production and create the conditions for a class dependent on selling labour-power.","Enclosures, dispossession, colonial extraction and coercive state policies are among the historically varied processes discussed in Marxian analysis.","It is not simply the saving of wealth by frugal individuals; it involves power, property transformation and coercion."],c:["Historical trajectories vary; use the concept with evidence and avoid treating all dispossession as identical."]});
+MODS.durkheim.LEARN.push({t:"Law as an indicator of solidarity",p:["Durkheim uses law as an observable indicator of the type of solidarity predominant in a society.","Repressive law, involving punishment of offences against the collective conscience, is associated with mechanical solidarity.","Restitutive law, which restores relations or regulates differentiated functions and contracts, is associated with organic solidarity.","The distinction is analytical: modern societies retain punitive elements and pre-modern societies also have forms of restitution."],c:["Critics caution that legal systems are complex and cannot be reduced to a single solidarity type."]});
+// Place Merton’s scholarly criticism in its own module; keep Parsons focused on Parsons.
+MODS.merton.CRIT=MODS.parsons.CRIT.filter(x=>x[0]==="Merton on deviance");
+MODS.parsons.CRIT=MODS.parsons.CRIT.filter(x=>x[0]!=="Merton on deviance");
+const $=s=>document.querySelector(s),app=$("#app"),nav=$("#nav");
+const ld=(k,d)=>{try{const x=localStorage.getItem(k);return x?JSON.parse(x):d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const SOON=["Family and kinship (26–30)","Religion (31–34)","Stratification (35–38)","Caste (Paper 2)"];
+let cur=null,tab="learn",ci=0,flip=false,qs=[],qi=0,sc=0,ans=false,cqs=[],cqi=0,csc=0,cans=false;
+const T={learn:"Learn",syllabus:"Syllabus",pyqs:"PYQs",crit:"Critiques",apps:"Applications",cards:"Flashcards",quiz:"Quiz",cumulative:"Cumulative test",cloze:"Fill blanks",mem:"Memory",fix:"Fix notes",write:"Answer lab",review:"Review due"};
+function home(){cur=null;nav.innerHTML="";
+ app.innerHTML=Object.entries(MODS).map(([k,m])=>{const kn=Object.keys(ld("known_"+k,{})).length;return`<div class="card" style="cursor:pointer" data-m="${k}"><h3>${m.title}</h3><div class="sub">${m.lec} · ${m.CARDS.length} flashcards · ${m.QUIZ.length} quiz questions · ${EXTRA[k].pyq.length} PYQs · mastered ${kn}/${m.CARDS.length}</div></div>`}).join("")+`<div class="card"><div class="tag">Study system upgrade</div><p>Each module now has a syllabus map, topic-wise PYQs (2013–2025, plus selected 2026 where identified), applied examples, practice prompts, answer lab and spaced-revision controls. Practice prompts are not actual UPSC PYQs.</p><div class="muted">PYQ source: topic-wise Paper I compilation. Verify exact wording with the original UPSC paper. Paper II is not included in this thinker-focused import; the 2026 item is selective, not a complete 2026 topic-wise extraction.</div></div><div class="card"><div class="tag">Coming next</div><ul>${SOON.map(s=>`<li>${s}</li>`).join("")}</ul></div>`;
+ app.querySelectorAll("[data-m]").forEach(e=>e.onclick=()=>{cur=e.dataset.m;tab="learn";ci=0;qs=[];draw()})}
+function draw(){const m=MODS[cur];
+ nav.innerHTML=`<button data-k="home">⌂ Modules</button>`+Object.entries(T).map(([k,v])=>`<button data-k="${k}" class="${k==tab?"on":""}">${v}</button>`).join("");
+ nav.onclick=e=>{const k=e.target.dataset.k;if(!k)return;if(k=="home")return home();tab=k;qs=[];draw()};
+ ({learn,syllabus,pyqs,cards,crit,quiz,cumulative,cloze,mem,fix,write,apps,review})[tab](m)}
+function syllabus(m){const x=EXTRA[cur];app.innerHTML=`<div class="card"><div class="tag">UPSC syllabus mapping</div><ul>${x.syllabus.map(v=>`<li>${v}</li>`).join("")}</ul><p class="muted">Coverage status is based on the uploaded Study Lab content, not a claim that every sub-dimension is complete. Use the Fix notes and PYQ tabs to identify remaining gaps.</p></div><div class="card"><b>Coverage checklist</b><p><label><input type="checkbox" data-check="concepts"> Core concepts understood</label></p><p><label><input type="checkbox" data-check="thinkers"> Thinkers and critiques revised</label></p><p><label><input type="checkbox" data-check="pyqs"> PYQs attempted</label></p><p><label><input type="checkbox" data-check="answers"> Timed answers written</label></p><p><label><input type="checkbox" data-check="revision"> Spaced revisions completed</label></p></div>`;const state=ld("coverage_"+cur,{});app.querySelectorAll("[data-check]").forEach(c=>{c.checked=!!state[c.dataset.check];c.onchange=()=>{state[c.dataset.check]=c.checked;sv("coverage_"+cur,state)}})}
+function pyqs(m){const x=EXTRA[cur];app.innerHTML=`<div class="card"><div class="tag">Actual PYQs · Paper I · 2013–2025 + selected 2026</div><p>Question wording is transcribed from a topic-wise Paper I compilation for 2013–2025; selected 2026 cross-topic question(s) are identified separately. Verify exact wording against the original UPSC paper. <a href="https://www.insightsonindia.com/wp-content/uploads/2026/04/upsc-sociology-optional-Previous-Year-Questions-topic-wise-paper-1-2013-to-2025.pdf" target="_blank" rel="noopener">Open topic-wise Paper I PYQ source</a>. For the selected 2026 cross-topic entry, see the <a href="https://www.writeupsc.app/upsc-optional-pyq/sociology" target="_blank" rel="noopener">2026 question index</a>. This is not a complete 2013–2026 archive.</p><div class="muted">${x.pyq.length} topic-linked questions in this module.</div></div>`+x.pyq.map(([y,q],i)=>`<div class="card qbox"><div class="sub">${y} · Actual PYQ · ${i+1}/${x.pyq.length}</div>${q}<p><label><input type="checkbox" data-pyq="${i}"> Attempted under timed conditions</label></p><textarea placeholder="Briefly note the demand, dimensions and thinkers you would use…" data-note="${i}"></textarea></div>`).join("");const st=ld("pyq_"+cur,{});app.querySelectorAll("[data-pyq]").forEach(c=>{c.checked=!!st[c.dataset.pyq]?.done;c.onchange=()=>{st[c.dataset.pyq]=st[c.dataset.pyq]||{};st[c.dataset.pyq].done=c.checked;sv("pyq_"+cur,st)}});app.querySelectorAll("[data-note]").forEach(t=>{t.value=st[t.dataset.note]?.note||"";t.onchange=()=>{st[t.dataset.note]=st[t.dataset.note]||{};st[t.dataset.note].note=t.value;sv("pyq_"+cur,st)}})}
+function apps(m){const x=EXTRA[cur];app.innerHTML=`<div class="card"><div class="tag">Contemporary and Indian applications</div><p>These are application pathways, not claims that a single theory explains the whole phenomenon. Select the relevant concept, show the mechanism, then identify limits or alternative explanations.</p></div>`+x.applications.map((v,i)=>`<div class="card"><b>${i+1}. ${v}</b></div>`).join("")+`<div class="card"><div class="tag">Practice prompts — not actual PYQs</div><ul>${x.practice.map(v=>`<li>${v}</li>`).join("")}</ul></div>`}
+function review(m){const sched=ld("sched_"+cur,{}),now=Date.now(),due=Object.entries(sched).filter(([i,v])=>v.due<=now);app.innerHTML=`<div class="card"><div class="tag">Spaced revision</div><h3>${due.length} cards due now</h3><p>Intervals are starter defaults: Again 10 minutes, Difficult 1 day, Good 3 days, Easy 7 days. They are local to this browser/device.</p><button class="btn p" id="startdue">Review due cards</button></div>`+(due.length?due.map(([i,v])=>`<div class="card">Card ${+i+1} · Last rating: ${v.rating} · Due ${new Date(v.due).toLocaleString()}</div>`).join(""):`<div class="card">No scheduled cards are due. Review a few cards and rate your recall to build the schedule.</div>`);$("#startdue").onclick=()=>{if(!due.length)return;ci=+due[0][0];tab="cards";flip=false;draw()}}
+function write(m){const saved=ld("answer_"+cur,{}),x=EXTRA[cur],q=saved.q||x.practice[0];app.innerHTML=`<div class="card"><div class="tag">Answer-writing workshop</div><p>Choose a practice prompt, write from memory, then assess the answer. Practice prompts here are not actual PYQs; use the PYQ tab for actual questions.</p><select id="prompt">${x.practice.map((v,i)=>`<option value="${i}" ${q===v?"selected":""}>${v}</option>`).join("")}</select><p><label>Time taken (minutes)<br><input id="mins" type="number" min="1" max="60" value="${saved.mins||""}" placeholder="e.g. 7 or 11"></label></p><textarea id="answer" placeholder="Write your answer here…">${saved.answer||""}</textarea><button class="btn p" id="saveans">Save answer</button><span class="muted" id="savedmsg"></span></div><div class="card"><b>Self-evaluation checklist</b><p id="rubricscore" class="muted">0/8 criteria checked</p>${["Did I answer the directive and every part of the question?","Is the introduction precise and sociological?","Have I explained concepts rather than merely named them?","Have I used relevant thinkers and competing perspectives?","Have I included a suitable Indian/contemporary illustration?","Have I evaluated limitations or counterarguments?","Does the conclusion directly answer the question?","Is the answer within the word/time limit?"] .map((v,i)=>`<p><label><input type="checkbox" data-rubric="${i}"> ${v}</label></p>`).join("")}<p class="muted">A strong answer needs relevance, explanation, application and evaluation—not a maximum number of names.</p></div>`;$("#prompt").onchange=e=>{saved.q=x.practice[+e.target.value];sv("answer_"+cur,saved)};$("#saveans").onclick=()=>{saved.q=$("#prompt").selectedOptions[0].text;saved.answer=$("#answer").value;saved.mins=$("#mins").value;sv("answer_"+cur,saved);$("#savedmsg").textContent="Saved on this device."};const rubric=ld("rubric_"+cur,{});app.querySelectorAll("[data-rubric]").forEach(c=>{c.checked=!!rubric[c.dataset.rubric];c.onchange=()=>{rubric[c.dataset.rubric]=c.checked;sv("rubric_"+cur,rubric);$("#rubricscore").textContent=app.querySelectorAll("[data-rubric]:checked").length+"/8 criteria checked"}});$("#rubricscore").textContent=app.querySelectorAll("[data-rubric]:checked").length+"/8 criteria checked"}
+function learn(m){app.innerHTML=m.LEARN.map(s=>`<div class="card"><h3>${s.t}</h3><ul>${s.p.map(x=>`<li>${x}</li>`).join("")}</ul>${s.c.length?`<details><summary>Criticisms (tap)</summary><ul>${s.c.map(x=>`<li>${x}</li>`).join("")}</ul></details>`:""}</div>`).join("")}
+function cards(m){const known=ld("known_"+cur,{}),sched=ld("sched_"+cur,{}),[q,a]=m.CARDS[ci],n=Object.keys(known).length,N=m.CARDS.length,due=Object.values(sched).filter(x=>!x.due||x.due<=Date.now()).length;
+ app.innerHTML=`<div class="sub">Card ${ci+1}/${N} · Marked known ${n}/${N} · Due now ${due}</div><div class="bar"><i style="width:${n/N*100}%"></i></div><div class="card fc" id="fc"><div>${flip?a:q}<div class="sub" style="margin-top:10px">${flip?"Rate your recall below":"Recall aloud before revealing the answer"}</div></div></div><button class="btn" id="pv">←</button><button class="btn" id="nx">→</button><div class="card"><b>How well did you recall?</b><div><button class="btn" data-rate="again">Again · 10 min</button><button class="btn" data-rate="hard">Difficult · 1 day</button><button class="btn" data-rate="good">Good · 3 days</button><button class="btn p" data-rate="easy">Easy · 7 days</button></div></div>`;
+ $("#fc").onclick=()=>{flip=!flip;cards(m)};const go=d=>{ci=(ci+d+N)%N;flip=false;cards(m)};$("#pv").onclick=()=>go(-1);$("#nx").onclick=()=>go(1);
+ app.querySelectorAll("[data-rate]").forEach(b=>b.onclick=()=>{const r=b.dataset.rate,mins={again:10,hard:1440,good:4320,easy:10080}[r];sched[ci]={rating:r,due:Date.now()+mins*60000,last:Date.now()};if(r==="good"||r==="easy")known[ci]=1;else delete known[ci];sv("sched_"+cur,sched);sv("known_"+cur,known);go(1)})}
+
+function quiz(m){if(!qs.length){qs=[...m.QUIZ].sort(()=>Math.random()-.5);qi=0;sc=0}
+ if(qi>=qs.length){const k="best_"+cur,b=ld(k,0);if(sc>b)sv(k,sc);app.innerHTML=`<div class="card"><h3>Score ${sc}/${qs.length}</h3><div class="sub">Best ${Math.max(b,sc)}</div><button class="btn p" id="rs">Retake</button></div>`;$("#rs").onclick=()=>{qs=[];quiz(m)};return}
+ const [q,o,c,w]=qs[qi];ans=false;
+ app.innerHTML=`<div class="sub">Question ${qi+1}/${qs.length}</div><div class="card"><b>${q}</b>${o.map((x,i)=>`<button class="opt" data-i="${i}">${x}</button>`).join("")}<div class="why" id="why"></div></div><button class="btn p" id="nq" hidden>Next</button>`;
+ app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(ans)return;ans=true;const i=+b.dataset.i;if(i==c)sc++;b.classList.add(i==c?"ok":"bad");app.querySelectorAll(".opt")[c].classList.add("ok");$("#why").textContent=w;$("#nq").hidden=false});
+ $("#nq").onclick=()=>{qi++;quiz(m)}}
+function cumulative(){if(!cqs.length){const pool=Object.entries(MODS).flatMap(([k,m])=>m.QUIZ.map(q=>[m.title,...q]));cqs=pool.sort(()=>Math.random()-.5).slice(0,15);cqi=0;csc=0}if(cqi>=cqs.length){const best=ld("best_cumulative",0);if(csc>best)sv("best_cumulative",csc);app.innerHTML=`<div class="card"><h3>Cumulative score: ${csc}/${cqs.length}</h3><p class="muted">Questions were sampled across all completed thinker modules.</p><button class="btn p" id="againcum">Retake cumulative test</button></div>`;$("#againcum").onclick=()=>{cqs=[];cumulative()};return}const [sch,q,o,c,w]=cqs[cqi];cans=false;app.innerHTML=`<div class="sub">Cumulative question ${cqi+1}/${cqs.length} · ${sch}</div><div class="card"><b>${q}</b>${o.map((v,i)=>`<button class="opt" data-i="${i}">${v}</button>`).join("")}<div class="why" id="why"></div></div><button class="btn p" id="nextcum" hidden>Next</button>`;app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(cans)return;cans=true;const i=+b.dataset.i;if(i===c)csc++;b.classList.add(i===c?"ok":"bad");app.querySelectorAll(".opt")[c].classList.add("ok");$("#why").textContent=w;$("#nextcum").hidden=false});$("#nextcum").onclick=()=>{cqi++;cumulative()}}
+function cloze(m){app.innerHTML=`<div class="sub">Tap a blank after saying the answer aloud.</div>`+m.CLOZE.map(([s])=>`<div class="card">${s.replace(/\[\[(.+?)\]\]/g,'<span class="blank">$1</span>')}</div>`).join("");app.querySelectorAll(".blank").forEach(b=>b.onclick=()=>b.classList.toggle("show"))}
+function crit(m){app.innerHTML=`<div class="card warn"><b>Scholarly critiques.</b> Added from the standard literature, not from your notes. Cite scholars and works only where you are sure, and cross-check with your texts.</div>`+m.CRIT.map(([h,l])=>`<div class="card"><h3>${h}</h3><ul>${l.map(([s,t])=>`<li><b>${s}:</b> ${t}</li>`).join("")}</ul></div>`).join("")}
+function mem(m){app.innerHTML=m.MN.map(([a,t])=>`<div class="card"><div class="mn">${a}</div>${t}</div>`).join("")}
+function fix(m){app.innerHTML=`<div class="sub">Points to double-check before using in the exam.</div>`+m.FIX.map(([a,b])=>`<div class="card fix"><b>${a}</b><div>${b}</div></div>`).join("")}
+function write(m){app.innerHTML=m.WRITE}
+home();
+</script></body></html>
