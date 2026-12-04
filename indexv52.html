@@ -230,7 +230,7 @@ const CLEAN_CRITS = {
     ]]
   ]
 };
-Object.entries(CLEAN_CRITS).forEach(([k, v]) => { if (MODS[k]) MODS[k].CRIT = v; });
+
 const MODS={};
 MODS.durkheim=(function(){
 const LEARN=[
@@ -1620,6 +1620,8 @@ MODS.durkheim.LEARN.push({t:"Law as an indicator of solidarity",p:["Durkheim use
 // Place Merton’s scholarly criticism in its own module; keep Parsons focused on Parsons.
 MODS.merton.CRIT.unshift(...MODS.parsons.CRIT.filter(x=>x[0]==="Merton on deviance"));
 MODS.parsons.CRIT=MODS.parsons.CRIT.filter(x=>x[0]!=="Merton on deviance");
+
+Object.entries(CLEAN_CRITS).forEach(([k, v]) => { if (MODS[k]) MODS[k].CRIT = v; });
 const $=s=>document.querySelector(s),app=$("#app"),nav=$("#nav");
 const ld=(k,d)=>{try{const x=localStorage.getItem(k);return x?JSON.parse(x):d}catch(e){return d}};
 const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
