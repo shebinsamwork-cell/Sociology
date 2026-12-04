@@ -50,6 +50,187 @@ textarea:focus,input:focus,select:focus{outline:2px solid var(--acc2);outline-of
 -->
 </main>
 <script>
+ // Concept-matched critiques across all modules
+const CLEAN_CRITS = {
+  durkheim: [
+    ["Religion & Totemism (Sacred–Profane, Collective Effervescence)", [
+      ["Armchair / Secondary-Data Method (Evans-Pritchard, 1965)", "Durkheim never conducted fieldwork; he relied on disputed second-hand accounts (Spencer & Gillen) of the Arunta, wrongly assuming they were the 'simplest' society and totemism was the origin of religion."],
+      ["Totemism as Classification, Not Self-Worship (Lévi-Strauss, 1962)", "Totems function as cognitive systems to classify clans and nature, rather than proof that society worships itself."],
+      ["Over-Rigid Sacred–Profane Dichotomy", "Durkheim treats sacred and profane as mutually exclusive, ignoring how everyday items (meals, books, home shrines) seamlessly blend both in lived religions."],
+      ["Neglect of Individual Psychological Function (Malinowski)", "By focusing only on collective effervescence, Durkheim overlooks how religion relieves individual anxiety during personal crises like death."],
+      ["Blindness to Power, Conflict & Patriarchy (Marx; Feminist Critics)", "Durkheim assumes religion always integrates, ignoring how it legitimises class domination, caste hierarchy, religious violence, and women's subordination (e.g. Sati)."],
+      ["Over-Extrapolation & Civic-Religion Reductionism", "Generalising from a small tribal group to complex world religions is flawed, and equating modern secularisation simply with nationalism/civic religion (even if partially supported by Robert Bellah) overlooks religious conflict and revival."]
+    ]],
+    ["Division of Labour & Solidarity (Mechanical vs. Organic, Anomie)", [
+      ["Over-Optimistic View of Anomie (Marxist Critique)", "Durkheim treats forced division of labour and anomie as temporary 'abnormal pathologies,' whereas Marxists argue exploitation and alienation are built into capitalism itself."],
+      ["False Linear Transition (Anthony Giddens)", "Mechanical and organic solidarity are not mutually exclusive stages; both coexist in modern societies, and repressive/restitutive law is an imperfect index of solidarity."],
+      ["Blindness to Ascriptive Inequalities", "Modern occupational specialisation has not erased caste, gender, and inherited privilege in work allocation."],
+      ["Tension Between Individualism and Constraint (Steven Lukes, 1973)", "Durkheim's defence of moral individualism sits uneasily with his emphasis on collective constraint, and his remedy of reviving occupational guilds is politically conservative."]
+    ]],
+    ["Social Facts & Le Suicide (Integration & Regulation Axes)", [
+      ["Social Construction of Official Statistics (Jack Douglas, 1967; J. Maxwell Atkinson, 1978)", "Suicide rates are not objective 'things'; coroners, police, and religious stigma (e.g. Catholic cover-ups vs. celebrated sallekhana) shape what gets recorded, while attempted suicides (higher among women) are excluded."],
+      ["Ecological Fallacy (W. S. Robinson, 1950)", "Durkheim infers individual suicide propensity from aggregate regional/religious rates."],
+      ["Empirical & Re-Analysis Flaws (Whitney Pope, 1976)", "Re-testing Durkheim's data weakens his claimed correlation between religion and suicide (though Maurice Halbwachs defended the broader social thesis)."],
+      ["Neglect of Subjective Meaning & Agency (Max Weber; Anthony Giddens)", "Explaining suicide solely through external social currents ignores actors' subjective motives and how structure and agency interact."]
+    ]]
+  ],
+  marx: [
+    ["Historical Materialism & Base–Superstructure", [
+      ["Economic Reductionism & Role of Ideas (Max Weber)", "Material production is not the sole engine of history; religious ethics (Protestantism) independently shaped modern capitalism."],
+      ["Relative Autonomy & Cultural Hegemony (Antonio Gramsci; Louis Althusser)", "The superstructure is not a mechanical reflection of the economic base; cultural hegemony sustains consent, and the economy determines only 'in the last instance.'"],
+      ["Unfalsifiable Historicism (Karl Popper, 1957)", "Treating historical stages as inevitable scientific laws turns sociology into unfalsifiable prophecy; real societies (e.g. China) skipped stages."]
+    ]],
+    ["Class Struggle, Polarisation & Capitalism", [
+      ["Non-Polarisation & Growth of Middle Classes (Ralf Dahrendorf, 1959; Erik Olin Wright)", "Instead of society splitting into two hostile camps, decomposition of capital/labour created expanding middle classes and 'contradictory class locations' (managers, professionals), with authority—not just ownership—defining conflict."],
+      ["Class as Lived Experience, Not Just Structure (E. P. Thompson, 1963)", "Objective economic position (class-in-itself) does not automatically generate revolutionary consciousness (class-for-itself); class is formed through historical culture and struggle."],
+      ["Neglect of Communication & Legitimation (Jürgen Habermas)", "Marx reduces human action to instrumental labour, underplaying communicative action and state legitimation crises."],
+      ["Failure of Communist Practice & Consensus Order (Functionalist Critique)", "Abolishing private property in the Eastern bloc created a new bureaucratic ruling class rather than a stateless utopia, while functionalists note society also relies on value consensus and non-economic incentives."]
+    ]],
+    ["Alienation & Asiatic Mode of Production", [
+      ["Variation by Technology & Deskilling (Robert Blauner, 1964 vs. Harry Braverman, 1974)", "Blauner showed alienation is not uniform across capitalism (peaking on assembly lines, lower in craft/automated work), whereas Braverman supported Marx by showing Taylorism deepens alienation through deskilling."],
+      ["Extension to Culture & Reification (Georg Lukács; Frankfurt School)", "Alienation extends beyond factory labour into commodity culture and consciousness."],
+      ["Flawed Asiatic Mode of Production (R. S. Sharma; Irfan Habib)", "Pre-colonial India was neither static nor classless; Indian Marxist historians demonstrated internal class differentiation and feudal dynamics, rejecting Marx's stagnant village thesis (and Karl Wittfogel's politically driven 'hydraulic despotism')."]
+    ]]
+  ],
+  weber: [
+    ["Methodology (Verstehen, Social Action, Ideal Types, Value Neutrality)", [
+      ["Lack of Intersubjective Grounding (Alfred Schutz, 1932)", "Weber never explained how actors share meanings in everyday life, leaving Verstehen overly individualistic."],
+      ["Subjectivity & Verification Problem (Émile Durkheim / Positivists)", "Empathetic interpretation depends on the researcher's intuition, making it hard to verify objectively compared to external social facts."],
+      ["Value-Laden Trait Selection (Critical Theorists)", "Selecting traits to construct an 'ideal type' already reflects the researcher's values, undermining strict value neutrality."],
+      ["Neglect of Structural Constraint (Talcott Parsons; Structuralists)", "Focusing on individual subjective meaning downplays how durable institutions and power constrain choice, while real actions rarely fit neatly into Weber's four pure action types."]
+    ]],
+    ["Rationalisation & Disenchantment", [
+      ["Domination Hidden Behind Instrumental Reason (Horkheimer & Adorno, 1944; Zygmunt Bauman, 1989)", "Weber's formal rationality does not merely bring efficiency; it strips away moral responsibility, enabling modern atrocities like the Holocaust."],
+      ["Neglect of Communicative Rationality (Jürgen Habermas, 1981)", "Weber reduced rationality to means–ends calculation, ignoring democratic, communicative rationality."],
+      ["Uneven Trajectory", "Disenchantment is neither linear nor universal; religion persists and revives alongside modern science."]
+    ]],
+    ["Power, Authority & Bureaucracy", [
+      ["Blindness to Ideological & Agenda-Setting Power (Steven Lukes, 1974; Nicos Poulantzas)", "Defining authority simply as 'legitimate compliance' ignores how ruling classes shape agendas and manufacture consent ideologically."],
+      ["Trained Incapacity & Goal Displacement (Robert K. Merton, 1940)", "Rigid adherence to bureaucratic rules makes officials inflexible, turning rules from means into ends."],
+      ["Iron Law of Oligarchy (Robert Michels, 1911)", "Large bureaucratic organisations inevitably concentrate power in an unaccountable elite."],
+      ["Informal Norms, Flexibility & Rule Types (Peter Blau; Alvin Gouldner; Michel Crozier; Burns & Stalker)", "Informal workgroups and bending rules often improve efficiency (Blau); rules create vicious circles of rigidity (Crozier); bureaucracies vary between mock, representative, and punishment-centred patterns (Gouldner); and mechanistic bureaucracy fails in dynamic environments (Burns & Stalker)."],
+      ["Gendered Bureaucracy (Joan Acker, 1990)", "Bureaucracies are not gender-neutral; job structures and hierarchies privilege male career patterns."]
+    ]],
+    ["Protestant Ethic & Spirit of Capitalism", [
+      ["Historical & Empirical Counter-Evidence (Joseph Schumpeter; Werner Sombart; Kurt Samuelsson, 1957)", "Capitalism flourished in Catholic Italian city-states before the Reformation (Schumpeter), early Calvinism was hostile to greed (Sombart, who credited Jewish merchants), and empirical correlations between Protestantism and industrial growth are weak (Samuelsson)."],
+      ["Reverse Causation & Neglect of Consumerism (Karl Kautsky)", "Economic shifts shaped religious reform rather than vice versa, and capitalism requires mass consumption, not merely ascetic saving."],
+      ["Misreading of Asian Religions", "Weber's portrayal of Hinduism as purely other-worldly ignores artha (material pursuit) and prosperous Indian merchant castes (supported by Milton Singer's studies)."]
+    ]]
+  ],
+  parsons: [
+    ["Social System, AGIL & Equilibrium", [
+      ["Conflict & Power Blindness (David Lockwood, 1956; Ralf Dahrendorf, 1958)", "Parsons confuses system integration with social integration, painting a consensual 'utopia' while ignoring structural conflict, coercion, and unequal power."],
+      ["Conservative Status-Quo Bias (Alvin Gouldner, 1970)", "Functionalism legitimises the existing Western capitalist welfare order as harmonious and necessary."],
+      ["Inability to Explain Radical Change", "'Moving equilibrium' explains gradual, evolutionary adaptation but cannot account for revolutions or sudden structural breakdowns."],
+      ["Oversocialised 'Cultural Dopes' & Missing Agency (Harold Garfinkel; George Homans, 1964)", "Actors are treated as passive puppets who mechanically internalise norms, ignoring strategic choice, exchange, and situational agency."],
+      ["Abstract Jargon Detached from History (C. Wright Mills, 1959)", "'Grand theory' obscures real historical power struggles behind impenetrable terminology (partially addressed later by Jeffrey Alexander's neofunctionalism)."]
+    ]],
+    ["Pattern Variables & Modernisation", [
+      ["False Tradition–Modernity Binary (Joseph Gusfield, 1967; Yogendra Singh; Milton Singer)", "Traditional and modern orientations are not mutually exclusive; in India, caste, kinship, and particularism adapt and coexist within modern institutions."],
+      ["Ethnocentrism & Neglect of Colonialism (Andre Gunder Frank; Immanuel Wallerstein)", "Treating Western capitalist values (Type B) as the universal endpoint of modernisation ignores how colonial exploitation underdeveloped the Global South."]
+    ]]
+  ],
+  merton: [
+    ["Middle-Range Theory & Functional Paradigm (Manifest/Latent, Dysfunctions)", [
+      ["Difficulty Measuring 'Net Balance' & Conservatism (Alvin Gouldner)", "Deciding whether an institution's functions outweigh its dysfunctions is subjective, and functional analysis still tends to privilege system stability over power struggles."],
+      ["Blurred Line Between Function and Conflict (Ralf Dahrendorf; Lewis Coser)", "What is 'functional' for a dominant group is often oppressive for subordinates, and social conflict itself can be integrative (Coser), complicating simple function/dysfunction labels."],
+      ["Grand Theory vs. Middle-Range Scope (Talcott Parsons; C. Wright Mills)", "Parsonsians view middle-range theory as fragmented, while Mills warned against empiricism detached from macro-historical power."]
+    ]],
+    ["Social Structure, Anomie & Deviance (Goals–Means Strain)", [
+      ["Non-Utilitarian & Subcultural Delinquency (Albert Cohen, 1955)", "Much youth deviance (vandalism, gang violence) is driven by 'status frustration' rather than blocked monetary goals."],
+      ["Unequal Illegitimate Opportunities (Richard Cloward & Lloyd Ohlin, 1960)", "Even crime requires access to networks and skills; illegitimate means are not equally open to everyone."],
+      ["Learned Behaviour & White-Collar Crime (Edwin Sutherland, 1939/1949)", "Deviance is learned through peer association, and high-status white-collar crime disproves the assumption that strain is concentrated among the poor."],
+      ["Social Reaction & Labelling (Howard Becker, 1963)", "Deviance is not an inherent property of an act; it is created when powerful groups label behaviour and selectively enforce laws against the poor."],
+      ["Control & Radical Marxist Critiques (Travis Hirschi, 1969; Taylor, Walton & Young, 1973; Messner & Rosenfeld, 1994)", "Hirschi asks why people conform (social bonds), Marxists link crime laws to capitalist property defence, and Messner & Rosenfeld show the 'American Dream' itself is criminogenic."]
+    ]],
+    ["Reference Group Theory", [
+      ["Non-Universal & Context-Dependent Selection", "Reference-group influence is not uniform; class, caste, gender, age, and media access constrain which groups people even know about or can emulate."]
+    ]]
+  ],
+  mead: [
+    ["Self, Role-Taking & Generalised Other", [
+      ["Conflicted Perspectives & 'Double Consciousness' (W. E. B. Du Bois, 1903)", "Mead assumes a unified 'generalised other,' ignoring how racial, caste, or gender oppression forces marginalised groups to internalise conflicting social standards."],
+      ["Culturally Specific Stages", "The preparatory, play, and game stages reflect specific childhood patterns rather than universal, fixed-age developmental milestones."],
+      ["Cognitive vs. Social Development (Jean Piaget)", "Mead underplays internal cognitive maturation in favour of pure social interaction."]
+    ]],
+    ["Symbolic Interactionism, Language & I and Me", [
+      ["Blindness to Macro-Power & Institutions (Structuralists; Sheldon Stryker)", "Focusing on micro-level interaction underplays how durable class, state, and patriarchal structures constrain identity (which Stryker's structural symbolic interactionism tried to bridge)."],
+      ["Over-Emphasis on Conscious Language", "Mead privileges conscious verbal symbols while neglecting non-verbal cues, emotion, and the unconscious (Freudian critique)."],
+      ["Unobservability of the 'I'", "Because the spontaneous 'I' is known only retrospectively after acting, it is difficult to study empirically."]
+    ]]
+  ],
+  family: [
+    ["Universality & Functionalist Family (Murdock, Parsons)", [
+      ["Non-Universality of the Nuclear Family (Kathleen Gough, 1959)", "Matrilineal Nayar tharavads lacked co-resident husbands and biological-father roles, refuting Murdock's universal definition (alongside Israeli kibbutzim, single-parent, and same-sex households)."],
+      ["Pre-Industrial Nuclear Households (Peter Laslett, 1965)", "Nuclear families were already common in pre-industrial England, challenging Parsons' claim that industrialisation created them."],
+      ["Idealisation of Gendered Roles & Hidden Abuse (Feminists; R. D. Laing; Vogel & Bell)", "Parsons naturalises the male-breadwinner/female-homemaker split while ignoring domestic violence, marital conflict, and psychological scapegoating inside nuclear families (though Christopher Lasch defended the family as a haven against state/market intrusion)."]
+    ]],
+    ["Family & Household Change (Indian Joint Family, Pure Relationship, Divorce)", [
+      ["Household Process Over Static Labels (A. M. Shah, 1973; I. P. Desai)", "Declaring the Indian joint family 'dead' mistakes a phase in the developmental cycle (nuclear household) for the loss of functional jointness and kin obligations (confirmed by Milton Singer and Pauline Kolenda)."],
+      ["Overstated Individual Choice (Ulrich Beck; Patricia Uberoi, 2006; Ashley Tellis)", "Giddens' 'pure relationship' overstates free choice; in India, caste endogamy, class, and family control still structure marriage (Uberoi), while urban marriage-equality campaigns often centre privileged groups over caste/class realities (Tellis)."],
+      ["Symmetrical Family Qualification (Young & Willmott, 1973 vs. Arlie Hochschild, 1989)", "While conjugal roles have become more joint, working women still bear the unpaid 'second shift.'"],
+      ["Industrialisation, Divorce & Child Outcomes (William Goode, 1963; Wallerstein vs. Hetherington)", "Goode showed industrialisation weakens wider kin control over marriage, while empirical studies on divorce remain divided between lasting harm (Wallerstein) and child resilience (Hetherington)."]
+    ]],
+    ["Descent, Alliance & Kinship Systems (Karve, Lévi-Strauss)", [
+      ["Local Land Ties Over Descent Rules (Edmund Leach, 1961)", "In Pul Eliya, practical land ownership and residence mattered more than abstract descent rules."],
+      ["Cultural Relatedness Over Biology (David Schneider, 1984; Janet Carsten, 2004)", "Kinship is not biological genealogy; it is actively made through shared living, feeding, and care."],
+      ["Matriliny ≠ Matriarchy", "In Khasi and Nair systems, descent and property pass through women, but authority often remains with male kin (mother's brother)."],
+      ["Regional Exceptions to Karve's Zones", "Irawati Karve's four Indian kinship zones are broad ideal types with significant local, caste, and tribal variations."]
+    ]]
+  ],
+  women: [
+    ["Sexual Division of Labour (Murdock vs. Oakley)", [
+      ["Refutation of Biological Determinism (Ann Oakley, 1974; Ester Boserup, 1970; Margaret Mead, 1935)", "Cross-cultural evidence shows heavy labour and cooking are shared across sexes, farming systems (shifting vs. plough) dictate women's economic roles (Boserup), and gender temperaments are culturally learned (Mead)."]
+    ]],
+    ["Patriarchy & Patriarchal Bargain (Walby, Kandiyoti, Chakravarti)", [
+      ["Risk of Homogenising Women & Blaming Victims", "Treating 'patriarchy' as a single uniform system ignores how caste, race, and class intersect (Kimberlé Crenshaw, 1989; Sharmila Rege, 2006; Chandra Mohanty, 1984), while Kandiyoti's 'patriarchal bargain' can be misread as blaming women for enforcing patriarchy rather than analysing their constrained survival strategies."],
+      ["Family as Refuge Under Racism (bell hooks; Patricia Hill Collins)", "Unlike white middle-class feminists who view the family purely as oppressive, Black feminists show it can be a vital site of solidarity against racism."],
+      ["Dual-Systems vs. Single-System Debate (Heidi Hartmann, 1979 vs. Shulamith Firestone)", "Hartmann argues capitalism and patriarchy are distinct, interlocking systems—explaining why patriarchy persisted even in socialist states."]
+    ]],
+    ["Gender, Education & Development (Sen, Goldin, Kabeer)", [
+      ["Education Is Necessary but Not Sufficient (Naila Kabeer; Claudia Goldin; Dyson & Moore)", "Rising female literacy does not automatically end dowry, honour norms, or low workforce participation (which follows a U-shaped curve during development, Goldin); true empowerment requires resources, agency, and institutional reform, not just employment that adds a double burden."]
+    ]]
+  ],
+  religion: [
+    ["Evolutionary & Functional Theories (Tylor, Müller, Malinowski)", [
+      ["Speculative 'Armchair' Evolutionism (Evans-Pritchard, 1965)", "Tylor's animism and Müller's naturism are untestable intellectualist/emotionalist guesses about origins, ignoring ritual context."],
+      ["Rationality of Magic & Meaning Over Anxiety (Evans-Pritchard; Clifford Geertz, 1966; Mary Douglas, 1966)", "Azande witchcraft operates as a coherent explanatory system for misfortune rather than mere anxiety relief (Malinowski), while Geertz and Douglas show religion provides cultural meaning and symbolic boundary-order."],
+      ["Conflict & Inequality Blindness (Marxist & Conflict Critics)", "Functionalism ignores how religion legitimises caste/gender hierarchy and fuels sectarian conflict."]
+    ]],
+    ["Secularisation, Revivalism & Fundamentalism", [
+      ["Reversal of the Secularisation Thesis (Peter Berger, 1999; José Casanova, 1994)", "Modernisation does not automatically kill religion; religion has 'deprivatised' and re-entered public politics globally (US, India, Middle East)."],
+      ["Believing Without Belonging & Existential Security (Grace Davie; Norris & Inglehart, 2004; Rodney Stark)", "Falling church attendance in Europe reflects institutional detachment rather than atheism (Davie), religious competition boosts participation (Stark), and religiosity persists wherever existential insecurity remains high (Norris & Inglehart)."],
+      ["Western Bias of 'Fundamentalism' & 'Secularism' (T. N. Madan; Ashis Nandy; Rajeev Bhargava)", "Fundamentalism is a modern defensive reaction (using modern media/organisation) rather than a traditional survival, while Western church–state separation fits South Asia poorly compared to indigenous tolerance or Bhargava's 'principled distance.'"],
+      ["Essentialism in 'Clash of Civilizations' (Edward Said)", "Huntington treats civilisations as monolithic religious blocs, ignoring internal diversity and political-economic drivers of conflict."]
+    ]],
+    ["Religious Organisations & Indian Traditions (Church–Sect–Cult, Great–Little Traditions)", [
+      ["Christian-Centric & Pejorative Typologies", "Troeltsch/Wallis's church–denomination–sect–cult matrix reflects Western Christian history and carries pejorative stigma (Eileen Barker's Moonie study refuted simple 'brainwashing' claims)."],
+      ["Fluidity of Great and Little Traditions", "Redfield's dichotomy is overly neat; in India, Sanskritic and local folk traditions continuously interpenetrate through universalisation and parochialisation (McKim Marriott)."]
+    ]]
+  ],
+  strat: [
+    ["Functionalist Stratification (Davis & Moore, Parsons)", [
+      ["Unmeasurable 'Importance' & Wasted Talent (Melvin Tumin, 1953)", "Functional importance cannot be objectively measured (soldier vs. CEO), stratification wastes the talent of the poor who cannot afford training, and inherited privilege—not merit—allocates positions."],
+      ["Social Valuation of Natural Differences (André Béteille)", "Nature creates differences (age, sex, strength), but society turns them into ranked inequalities through cultural valuation."],
+      ["Power & Conflict Over Functional Need (Gerhard Lenski, 1966; Marxists)", "Inequality reflects power struggles over surplus rather than societal consensus, and functionalism cannot explain closed caste systems."],
+      ["Persistence ≠ Functional Necessity (Eva Rosenfeld; Milovan Djilas, 1957)", "Power/prestige strata in Israeli kibbutzim and Communist bureaucracies prove stratification persists without private property, not that it is functionally beneficial."]
+    ]],
+    ["Marxist & Weberian Stratification (Class, Status, Party)", [
+      ["Multidimensionality vs. Economic Determinism", "Marx reduces stratification to property ownership and predicts inevitable polarisation, whereas Weber separates class, status, and party—explaining why status groups (caste) and bureaucracies prevent simple class polarisation, though Weber under-theorises capitalist exploitation."],
+      ["Social Closure & Cultural Capital (Frank Parkin, 1971; Pierre Bourdieu, 1979)", "Dominant groups maintain advantage through credential/caste exclusion (closure) and inherited cultural taste/capital, not just income."]
+    ]],
+    ["Gender, Race & Ethnicity in Stratification", [
+      ["'Intellectual Sexism' of Classical Models (Joan Acker, 1973; Sylvia Walby)", "Assigning women's class solely through the male head of household ignores unpaid domestic labour, occupational segregation, and patriarchy as independent axes of stratification."],
+      ["Primordialism vs. Instrumentalism (Clifford Geertz vs. Fredrik Barth, 1969)", "Geertz essentialises ethnic ties as ancient and fixed, whereas Barth shows ethnic boundaries are fluid and strategically mobilised—though pure instrumentalism underplays deep emotional attachment."]
+    ]],
+    ["Social Mobility, Education & Poverty/Exclusion", [
+      ["Structural vs. Circulation Mobility & Reproduction (Pitirim Sorokin; Bowles & Gintis, 1976; Michael Young, 1958)", "High aggregate mobility rates often reflect changing job structures rather than true equality of opportunity; schooling reproduces class via the 'correspondence principle' (Bowles & Gintis), and 'meritocracy' legitimises inequality (Young)."],
+      ["Culture of Poverty vs. Structural Constraint (Oscar Lewis vs. Valentine & Liebow)", "Blaming poverty on a fatalistic subculture ignores how short-term choices are rational responses to severe material and institutional constraints."],
+      ["Limits of Income Headcounts (Amartya Sen, 1999; Peter Townsend, 1979)", "Income poverty lines miss multidimensional capability deprivation and social exclusion (Hilary Silver's paradigms), though capability approaches are harder to measure statistically."]
+    ]]
+  ]
+};
+Object.entries(CLEAN_CRITS).forEach(([k, v]) => { if (MODS[k]) MODS[k].CRIT = v; });
 const MODS={};
 MODS.durkheim=(function(){
 const LEARN=[
